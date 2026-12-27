@@ -33,9 +33,8 @@ Tämä laite on keksitty harjoituksia varten. Käytä sen tietoja, kun sivun [Tu
 
 | Kenttä | Esimerkkilaite |
 |---|---|
-| Sijainti | Tulostinhuone |
-| Ohjatut tulostusvuorot | Tiistaisin kello 12.00–15.00 |
-| Varaus | Lista huoneen ovessa |
+| Sijainti | 3D-tulostusluokka |
+| Tulostusaika | Sovitaan opettajan kanssa |
 | Kuka saa käynnistää | Opiskelija opettajan luvalla |
 | Kuka valvoo ja miten | Käynnistäjä on paikalla ensimmäisen kerroksen ajan. Sen jälkeen valvoo sovittu henkilö. |
 | Pisin sallittu tulostus | 8 tuntia |
@@ -48,7 +47,7 @@ Tämä laite on keksitty harjoituksia varten. Käytä sen tietoja, kun sivun [Tu
 | Ilmanvaihto tulostuksen jälkeen | Jää päälle, kunnes kappale on irrotettu |
 | Jäähtyminen | Alustan lämpötila näkyy laitteen näytössä. Kappale irrotetaan, kun alusta on huoneen lämpöinen. |
 | Kotelon avaaminen | Opettaja kertoo, milloin luukun saa avata |
-| Viimeistely | Hiontapiste tulostinhuoneessa, pihdit ja hiomapaperi |
+| Viimeistely | Hiontapiste tulostusluokassa, pihdit ja hiomapaperi |
 | Toiminta vian sattuessa | Paina tauko, älä koske suuttimeen ja kutsu opettaja. Jos huomaat savua tai palaneen hajua, katkaise tulostimesta virta, jos pääset siihen turvallisesti, siirry kauemmas ja kutsu opettaja. |
 | Vikailmoitus | Opettajalle samana päivänä |
 | Suojaimet | Suojalasit hyllyssä tulostimen vieressä |
