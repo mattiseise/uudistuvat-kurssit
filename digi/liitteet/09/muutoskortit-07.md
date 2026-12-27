@@ -1,6 +1,6 @@
 # Hakukortit: 07 Asiakastyön dokumentti
 
-Korttisi numero on opiskelijanumerosi viimeinen numero. Jos et tiedä numeroa, kysy kortti opettajalta. Opettaja voi antaa myös toisen kortin. Saat harjoitella etukäteen. Jos työssäsi ei ole kortin asiaa, ota seuraava kortti. Kortin 9 jälkeen tulee kortti 0.
+Korttisi numero on opiskelijanumerosi viimeinen numero. Jos et tiedä numeroasi, pyydä opettajaa valitsemaan sinulle kortti. Opettaja voi antaa myös toisen kortin. Saat harjoitella etukäteen. Jos työssäsi ei ole kortin asiaa, ota seuraava kortti. Kortin 9 jälkeen tulee kortti 0.
 
 | Kortti | Näytä | Missä vastaus voi olla |
 |---|---|---|

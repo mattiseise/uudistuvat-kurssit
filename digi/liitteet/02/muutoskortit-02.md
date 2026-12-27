@@ -1,6 +1,6 @@
 # Muutoskortit: Kartoita kissailta
 
-Kortin numero on opiskelijanumerosi viimeinen numero. Jos et tiedä numeroa, kysy kortti opettajalta.
+Kortin numero on opiskelijanumerosi viimeinen numero. Jos et tiedä numeroasi, pyydä opettajaa valitsemaan sinulle kortti.
 
 | Kortti | Muutos |
 |---|---|

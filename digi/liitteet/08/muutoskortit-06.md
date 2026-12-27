@@ -1,6 +1,6 @@
 # Muutoskortit: 06 Oma asiakastyö
 
-Korttisi numero on opiskelijanumerosi viimeinen numero. Jos et tiedä numeroa, kysy kortti opettajalta. Opettaja voi antaa myös toisen kortin. Saat harjoitella muutosta etukäteen.
+Korttisi numero on opiskelijanumerosi viimeinen numero. Jos et tiedä numeroasi, pyydä opettajaa valitsemaan sinulle kortti. Opettaja voi antaa myös toisen kortin. Saat harjoitella muutosta etukäteen.
 
 | Kortti | Muutos | Mistä aloitat |
 |---|---|---|

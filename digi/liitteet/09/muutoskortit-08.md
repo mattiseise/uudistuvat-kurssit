@@ -1,6 +1,6 @@
 # Kysymyskortit: 08 Perustele työsi asiakkaalle
 
-Korttisi numero on opiskelijanumerosi viimeinen numero. Jos et tiedä numeroa, kysy kortti opettajalta. Opettaja voi antaa myös toisen kortin. Saat harjoitella vastausta etukäteen. Jos kysymys ei sovi työhösi, ota seuraava kortti. Kortin 9 jälkeen tulee kortti 0.
+Korttisi numero on opiskelijanumerosi viimeinen numero. Jos et tiedä numeroasi, pyydä opettajaa valitsemaan sinulle kortti. Opettaja voi antaa myös toisen kortin. Saat harjoitella vastausta etukäteen. Jos kysymys ei sovi työhösi, ota seuraava kortti. Kortin 9 jälkeen tulee kortti 0.
 
 | Kortti | Asiakas kysyy | Mieti ennen vastausta |
 |---|---|---|
