@@ -1,0 +1,13 @@
+﻿Palvelu;Kuka käyttää;Pituus merkkeinä;Sama salasana muualla;Vaihdettu;Palvelusta vuotanut tietoja;Toinen vahvistus käytössä
+Yrityksen sähköposti;omistaja ja myyjä;9;kyllä, kolmessa paikassa;2019;ei tiedossa;ei
+Tukkukauppa;omistaja;9;kyllä, sama kuin sähköpostissa;2021;kyllä, 2024;ei
+Kirjanpito-ohjelma;omistaja;16;ei;2025;ei tiedossa;kyllä
+Verkkopankki;omistaja;käytössä pankin oma tunnistus;ei;ei koske;ei tiedossa;kyllä
+Ajanvarauspalvelu;myyjä ja asentaja;8;kyllä, sama kuin tiskin koneessa;2022;ei tiedossa;ei
+Tiskin kannettava;kaikki kolme, sama tunnus;8;kyllä, sama kuin ajanvarauksessa;2022;ei koske;ei
+Toimiston pöytäkone;omistaja;14;ei;2024;ei koske;ei
+Reitittimen hallinta;ei tiedossa;tehtaan salasana;kyllä, kaikissa samanlaisissa laitteissa;ei koskaan;ei koske;ei
+Sosiaalinen media;myyjä;11;ei;2023;ei tiedossa;ei
+Pilvitallennus;omistaja;18;ei;2025;ei tiedossa;kyllä
+Pyörien varaosahaku;asentaja;8;kyllä, sama kuin asentajan omassa sähköpostissa;2020;kyllä, 2023;ei
+Musiikkipalvelu;myyjä;10;ei;2024;ei tiedossa;ei

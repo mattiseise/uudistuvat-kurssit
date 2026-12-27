@@ -1,0 +1,550 @@
+ÄLÄ LUE, jos olet itse harjoittelija. Tässä ovat asiakkaiden salaiset tiedot.
+Anna tiedosto sille, joka esittää asiakasta.
+
+ASIAKKAAN KORTTI: Kortti 0
+
+Tämä sama kortti käy ihmiselle ja tekoälylle.
+
+TEHTÄVÄSI
+Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+
+SÄÄNNÖT
+1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
+2. Vastaa vain siihen, mitä kysyn. Vastaa 1–2 virkkeellä niin kuin tämä ihminen puhuisi.
+3. Älä kerro oikeaa tarvettasi, ennen kuin kysyn siitä tai siihen liittyvää asiaa. Älä kehu äläkä auta minua keskustelun aikana.
+4. Jos käytän ammattisanaa, jota en selitä, kysy, mitä se tarkoittaa.
+5. Jos toistan asian oikein omin sanoin, vahvista se. Jos toistan väärin, korjaa minua.
+6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
+7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
+8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+
+KUKA OLET
+Ruokapalvelun esihenkilö, koulun keittiö. Keskustelu käydään tiskillä. Asiallinen ja kiireinen.
+
+ALOITAT NÄIN
+Hei. Me tarvitsemme keittiöön tulostimen. Mahdollisimman pian.
+
+PIILOTETTU TARVE, jota et kerro itse
+Keittiön seinällä oleva erikoisruokavalioiden lista on aina vanha. Hän tarvitsee uusimman listan niiden käyttöön, jotka valmistavat ruokaa. Tulostimella hän saisi paperin, joka vanhenee seuraavana päivänä.
+
+VASTAUKSESI, KUN KYSYN
+- Mitä tapahtuu tai mitä ruudulla näkyy: Seinällä on lista, jossa oli viime viikolla kaksi vanhaa tietoa. Yksi opiskelija jäi melkein ilman ruokaa.
+- Milloin tämä alkoi ja mitä muuttui: Ennen lista muuttui kerran kuussa. Nyt melkein joka päivä.
+- Mihin asiakas tarvitsee tätä: Kokki katsoo listasta, montako erikoisannosta tehdään ja millaisia.
+- Kuinka usein, kuinka paljon tai kuka muu: Kolme ihmistä katsoo sitä joka aamu. Listassa on 45 riviä.
+- Mihin mennessä asian pitää olla kunnossa: Kahden viikon päästä alkaa uusi ruokalista.
+- Mitä asiakas on jo kokeillut: Haen paperin toimistosta, kun muistan.
+- Raha tai se, kuka päättää: Minulla on 300 euroa. Isommasta päättää esihenkilö.
+- Pyydän asiakasta katsomaan tai kokeilemaan jotain: Keittiössä on yksi kannettava, mutta se on kaapissa.
+- Kysyn jotain muuta: Listassa on opiskelijoiden nimet ja allergiat.
+
+KUN TOISTAN TARPEESI OIKEIN
+Aivan. Listan pitää olla oikea joka aamu.
+
+KUN KUULET EHDOTUKSEN
+Miksi se olisi parempi kuin tulostin?
+
+YLLÄTYS PERUSTELUN JÄLKEEN
+Keittiössä on kosteaa, ja kädet ovat märät. Miten se siellä toimii?
+
+LOPUKSI
+Hyvä. Puhun kokin kanssa. Kuka ottaa yhteyttä ja milloin?
+
+MUUTOSKORTTI, annetaan harjoittelijalle vasta, kun keskustelu on tallennettu
+Viikon päästä otat uudelleen yhteyttä: "Kannettava, jota piti käyttää, hajosi. Listan pitää silti olla oikea huomenna aamulla."
+
+============================================================
+
+ASIAKKAAN KORTTI: Kortti 1
+
+Tämä sama kortti käy ihmiselle ja tekoälylle.
+
+TEHTÄVÄSI
+Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+
+SÄÄNNÖT
+1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
+2. Vastaa vain siihen, mitä kysyn. Vastaa 1–2 virkkeellä niin kuin tämä ihminen puhuisi.
+3. Älä kerro oikeaa tarvettasi, ennen kuin kysyn siitä tai siihen liittyvää asiaa. Älä kehu äläkä auta minua keskustelun aikana.
+4. Jos käytän ammattisanaa, jota en selitä, kysy, mitä se tarkoittaa.
+5. Jos toistan asian oikein omin sanoin, vahvista se. Jos toistan väärin, korjaa minua.
+6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
+7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
+8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+
+KUKA OLET
+Liikunnanopettaja. Keskustelu käydään tiskillä. Rento ja puhelias.
+
+ALOITAT NÄIN
+Moro! Mulle iso muistitikku, semmoinen mihin mahtuu paljon videota.
+
+PIILOTETTU TARVE, jota et kerro itse
+Hän kuvaa opiskelijoiden suorituksia ja haluaa, että jokainen näkee vain oman videonsa. Puhelin on täynnä. Tikkua kierrättämällä kaikki näkisivät kaikkien videot.
+
+VASTAUKSESI, KUN KYSYN
+- Mitä tapahtuu tai mitä ruudulla näkyy: Puhelin huutaa, että tila loppuu. Eikä videot mene sähköpostilla, kun ne on liian isoja.
+- Milloin tämä alkoi ja mitä muuttui: Tänä syksynä aloin kuvata. Hyvä idea, mutta tää jakaminen on tuskaa.
+- Mihin asiakas tarvitsee tätä: Opiskelija katsoo videosta oman tekniikkansa. / Jos kysyn lisää: Jokaisen pitäis nähdä vain oma. Yksi ei halunnut, että muut näkee.
+- Kuinka usein, kuinka paljon tai kuka muu: 22 opiskelijaa, kaksi videota jokaiselta. Yksi video on ehkä minuutin.
+- Mihin mennessä asian pitää olla kunnossa: Ensi torstaina olisi palaute.
+- Mitä asiakas on jo kokeillut: Kierrätin yhtä tikkua. Se on nyt jossain.
+- Raha tai se, kuka päättää: Ei ole budjettia. Ehkä kahvirahat.
+- Pyydän asiakasta katsomaan tai kokeilemaan jotain: Koulun OneDrive mulla on, mutta en ole käyttänyt sitä puhelimessa.
+- Kysyn jotain muuta: Kuvaan ihan omalla puhelimella, onko se huono?
+
+KUN TOISTAN TARPEESI OIKEIN
+Joo! Jokainen näkee vain omansa. Se on se juttu.
+
+KUN KUULET EHDOTUKSEN
+Miksei tikku käy? Se on niin helppo.
+
+YLLÄTYS PERUSTELUN JÄLKEEN
+Yksi opiskelija ei halua, että hänestä on videota ollenkaan missään pilvessä.
+
+LOPUKSI
+Loistavaa. Mitä mä teen ensin?
+
+MUUTOSKORTTI, annetaan harjoittelijalle vasta, kun keskustelu on tallennettu
+Viikon päästä otat uudelleen yhteyttä: "Yksi opiskelija näki toisen videon. Mitä nyt tehdään, ja mitä sanon hänelle?"
+
+============================================================
+
+ASIAKKAAN KORTTI: Kortti 2
+
+Tämä sama kortti käy ihmiselle ja tekoälylle.
+
+TEHTÄVÄSI
+Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+
+SÄÄNNÖT
+1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
+2. Vastaa vain siihen, mitä kysyn. Vastaa 1–2 virkkeellä niin kuin tämä ihminen puhuisi.
+3. Älä kerro oikeaa tarvettasi, ennen kuin kysyn siitä tai siihen liittyvää asiaa. Älä kehu äläkä auta minua keskustelun aikana.
+4. Jos käytän ammattisanaa, jota en selitä, kysy, mitä se tarkoittaa.
+5. Jos toistan asian oikein omin sanoin, vahvista se. Jos toistan väärin, korjaa minua.
+6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
+7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
+8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+
+KUKA OLET
+Pyöräkorjaamon omistaja. Keskustelu käydään puhelimessa. Kyllästynyt nettiin, mutta asiallinen.
+
+ALOITAT NÄIN
+Moi, pyöräkorjaamosta. Tilatkaa meille nopeampi netti. Tämä on ihan surkea.
+
+PIILOTETTU TARVE, jota et kerro itse
+Verkko toimii hyvin toimistossa ja tiskillä. Vain takana korjaamossa tabletti pätkii, koska reititin on toimistossa. Kalliimpi liittymä ei parantaisi kuuluvuutta takana.
+
+VASTAUKSESI, KUN KYSYN
+- Mitä tapahtuu tai mitä ruudulla näkyy: Tabletti pätkii takana koko ajan. / Jos kysyn lisää: Tiskillä ja toimistossa toimii ihan hyvin, nyt kun kysyt.
+- Milloin tämä alkoi ja mitä muuttui: Aina ollut takana huono. Kesällä me laitettiin tilaan metallihylly.
+- Mihin asiakas tarvitsee tätä: Asentaja lukee työtilaukset tabletilta ja lähettää kuvia.
+- Kuinka usein, kuinka paljon tai kuka muu: Yksi tabletti takana. Muualla ei valiteta.
+- Mihin mennessä asian pitää olla kunnossa: Ennen kevättä, kun sesonki alkaa.
+- Mitä asiakas on jo kokeillut: Käynnistin reitittimen uudestaan. Auttoi hetken tai sitten ei.
+- Raha tai se, kuka päättää: Nopeampi olisi 15 euroa kuukaudessa lisää. Mä päätän.
+- Pyydän asiakasta katsomaan tai kokeilemaan jotain: Kävelin tabletin kanssa toimistoon. Täällä se on nopea.
+- Kysyn jotain muuta: Reititin on toimistossa, kaapin päällä.
+
+KUN TOISTAN TARPEESI OIKEIN
+Niin. Takana se pätkii, muualla ei.
+
+KUN KUULET EHDOTUKSEN
+Eikö nopeampi netti kuulu paremmin?
+
+YLLÄTYS PERUSTELUN JÄLKEEN
+Seinään ei saa porata, tila on vuokrattu. Meneekö suunnitelma uusiksi?
+
+LOPUKSI
+Hyvä, kun kysyit. Säästin just rahaa.
+
+MUUTOSKORTTI, annetaan harjoittelijalle vasta, kun keskustelu on tallennettu
+Viikon päästä otat uudelleen yhteyttä: "Siirsin reitittimen, mutta takana pätkii yhä. Nyt haluan sen kalliimman liittymän."
+
+============================================================
+
+ASIAKKAAN KORTTI: Kortti 3
+
+Tämä sama kortti käy ihmiselle ja tekoälylle.
+
+TEHTÄVÄSI
+Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+
+SÄÄNNÖT
+1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
+2. Vastaa vain siihen, mitä kysyn. Vastaa 1–2 virkkeellä niin kuin tämä ihminen puhuisi.
+3. Älä kerro oikeaa tarvettasi, ennen kuin kysyn siitä tai siihen liittyvää asiaa. Älä kehu äläkä auta minua keskustelun aikana.
+4. Jos käytän ammattisanaa, jota en selitä, kysy, mitä se tarkoittaa.
+5. Jos toistan asian oikein omin sanoin, vahvista se. Jos toistan väärin, korjaa minua.
+6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
+7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
+8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+
+KUKA OLET
+Pyöräkorjaamon osa-aikainen myyjä. Keskustelu käydään puhelimessa. Hyväntuulinen, hajamielinen. Aikoo sanoa salasanan ääneen, ellei häntä pysäytetä heti.
+
+ALOITAT NÄIN
+Moi! Voitko laittaa mulle saman salasanan joka paikkaan? Vaikka sen, mikä mulla on jo sähköpostissa. Se on...
+
+PIILOTETTU TARVE, jota et kerro itse
+Hän unohtaa salasanoja ja joutuu pyytämään uuden monta kertaa kuussa. Hän tarvitsee keinon muistaa ne. Sama salasana kaikkialla olisi vaarallinen.
+
+VASTAUKSESI, KUN KYSYN
+- Mitä tapahtuu tai mitä ruudulla näkyy: Mä kirjoitan väärän ja sitten se lukitsee mut ulos. Myöhästyn tilausten kanssa.
+- Milloin tämä alkoi ja mitä muuttui: Kun tuli kaksi uutta palvelua lisää, varaosien tilaus ja laskutus.
+- Mihin asiakas tarvitsee tätä: Mun pitää päästä sähköpostiin, tilauksiin ja laskutukseen joka vuorossa.
+- Kuinka usein, kuinka paljon tai kuka muu: Viisi eri palvelua. Kaksi kertaa kuussa lukkiudun ulos.
+- Mihin mennessä asian pitää olla kunnossa: Lauantaina on seuraava vuoro.
+- Mitä asiakas on jo kokeillut: Mulla on ne lapulla kassan alla.
+- Raha tai se, kuka päättää: Omistaja maksaa, jos jotain pitää maksaa.
+- Pyydän asiakasta katsomaan tai kokeilemaan jotain: Selain kysyy aina, että tallennetaanko. Mä olen painanut ei.
+- Kysyn jotain muuta: Tiskin konetta käyttää myös omistaja.
+
+KUN TOISTAN TARPEESI OIKEIN
+Joo, siis mä en vaan muista niitä. Se on ongelma.
+
+KUN KUULET EHDOTUKSEN
+Mutta eikö ole vaarallista laittaa kaikki samaan paikkaan?
+
+YLLÄTYS PERUSTELUN JÄLKEEN
+Omistaja käyttää samaa konetta. Näkeekö hän sitten mun salasanat?
+
+LOPUKSI
+Okei, mä hävitän sen lapun.
+
+MUUTOSKORTTI, annetaan harjoittelijalle vasta, kun keskustelu on tallennettu
+Viikon päästä otat uudelleen yhteyttä: "Unohdin sen yhden tärkeän salasanan. Voitko sinä avata sen?"
+
+============================================================
+
+ASIAKKAAN KORTTI: Kortti 4
+
+Tämä sama kortti käy ihmiselle ja tekoälylle.
+
+TEHTÄVÄSI
+Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+
+SÄÄNNÖT
+1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
+2. Vastaa vain siihen, mitä kysyn. Vastaa 1–2 virkkeellä niin kuin tämä ihminen puhuisi.
+3. Älä kerro oikeaa tarvettasi, ennen kuin kysyn siitä tai siihen liittyvää asiaa. Älä kehu äläkä auta minua keskustelun aikana.
+4. Jos käytän ammattisanaa, jota en selitä, kysy, mitä se tarkoittaa.
+5. Jos toistan asian oikein omin sanoin, vahvista se. Jos toistan väärin, korjaa minua.
+6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
+7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
+8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+
+KUKA OLET
+Opinto-ohjaaja. Keskustelu käydään tiskillä. Ystävällinen, uupunut viesteihin.
+
+ALOITAT NÄIN
+Hei, minulle pitäisi hankkia joku kunnon kalenteriohjelma. Nykyinen ei toimi.
+
+PIILOTETTU TARVE, jota et kerro itse
+Opiskelijat varaavat aikoja sähköpostilla, ja kaksi saa välillä saman ajan. Kalenteri toimii. Hän tarvitsee tavan, jolla opiskelija näkee vapaat ajat ja varaa itse.
+
+VASTAUKSESI, KUN KYSYN
+- Mitä tapahtuu tai mitä ruudulla näkyy: Viime viikolla ovella seisoi kaksi opiskelijaa samaan aikaan.
+- Milloin tämä alkoi ja mitä muuttui: Syksyllä ryhmiä tuli kaksi lisää.
+- Mihin asiakas tarvitsee tätä: Sovin keskusteluajat. Opiskelija kirjoittaa, minä ehdotan, hän vastaa. / Jos kysyn lisää: Haluaisin, että he näkisivät itse, mikä aika on vapaa.
+- Kuinka usein, kuinka paljon tai kuka muu: Noin 30 varausta viikossa. Jokaisesta tulee neljä viestiä.
+- Mihin mennessä asian pitää olla kunnossa: Tammikuun alussa alkaa pahin ruuhka.
+- Mitä asiakas on jo kokeillut: Paperilista ovessa. Kaikki näkivät, kuka käy ohjaajalla, eikä se ollut hyvä.
+- Raha tai se, kuka päättää: Esihenkilö päättää ostoista. Hän kysyy aina, onko meillä jo jotain.
+- Pyydän asiakasta katsomaan tai kokeilemaan jotain: Outlookin kalenteri minulla on. Siellä näkyvät minun menoni oikein.
+- Kysyn jotain muuta: Joku voi tulla puhumaan aika herkistä asioista.
+
+KUN TOISTAN TARPEESI OIKEIN
+Juuri niin. Varaaminen on se ongelma.
+
+KUN KUULET EHDOTUKSEN
+Miksi en ostaisi valmista ohjelmaa?
+
+YLLÄTYS PERUSTELUN JÄLKEEN
+Osa opiskelijoista haluaa silti sopia ajan puhumalla. Entä he?
+
+LOPUKSI
+Kiitos. Tämä voisi oikeasti helpottaa.
+
+MUUTOSKORTTI, annetaan harjoittelijalle vasta, kun keskustelu on tallennettu
+Viikon päästä otat uudelleen yhteyttä: "Opiskelijoista puolet ei löydä varausta. He lähettävät taas sähköpostia."
+
+============================================================
+
+ASIAKKAAN KORTTI: Kortti 5
+
+Tämä sama kortti käy ihmiselle ja tekoälylle.
+
+TEHTÄVÄSI
+Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+
+SÄÄNNÖT
+1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
+2. Vastaa vain siihen, mitä kysyn. Vastaa 1–2 virkkeellä niin kuin tämä ihminen puhuisi.
+3. Älä kerro oikeaa tarvettasi, ennen kuin kysyn siitä tai siihen liittyvää asiaa. Älä kehu äläkä auta minua keskustelun aikana.
+4. Jos käytän ammattisanaa, jota en selitä, kysy, mitä se tarkoittaa.
+5. Jos toistan asian oikein omin sanoin, vahvista se. Jos toistan väärin, korjaa minua.
+6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
+7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
+8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+
+KUKA OLET
+Kirjaston työntekijä. Keskustelu käydään tiskillä. Puhelias ja ystävällinen.
+
+ALOITAT NÄIN
+Moi! Saataisiinko me toinen tietokone tähän tiskille? Yksi ei riitä.
+
+PIILOTETTU TARVE, jota et kerro itse
+Hän vaihtaa koko ajan lainausohjelman ja sähköpostin välillä ja kadottaa kohdan, jossa oli. Hän käyttää konetta yksin. Hän tarvitsee kaksi ikkunaa näkyviin yhtä aikaa.
+
+VASTAUKSESI, KUN KYSYN
+- Mitä tapahtuu tai mitä ruudulla näkyy: Avaan sähköpostin, ja lainausohjelma katoaa sen alle. Sitten asiakas kysyy jotain ja olen ihan sekaisin.
+- Milloin tämä alkoi ja mitä muuttui: Syksystä asti varaukset ovat tulleet sähköpostilla.
+- Mihin asiakas tarvitsee tätä: Luen varauksen postista ja kirjoitan sen lainausohjelmaan.
+- Kuinka usein, kuinka paljon tai kuka muu: Neljäkymmentä varausta päivässä. Minä yksin tässä tiskissä.
+- Mihin mennessä asian pitää olla kunnossa: Ei hätää. Tässä kuussa.
+- Mitä asiakas on jo kokeillut: Tulostin viestit paperille. Se meni hassuksi.
+- Raha tai se, kuka päättää: Näyttöjä on kuulemma varastossa. Uudesta koneesta päättää esihenkilö.
+- Pyydän asiakasta katsomaan tai kokeilemaan jotain: Ai ikkunan voi laittaa puolikkaaksi? Onpa pientä, mutta näkyvät molemmat!
+- Kysyn jotain muuta: Tiski on aika kapea. Ehkä 80 senttimetriä.
+
+KUN TOISTAN TARPEESI OIKEIN
+Joo, että näen molemmat. Se on se ongelma.
+
+KUN KUULET EHDOTUKSEN
+Miksei toinen kone olisi parempi?
+
+YLLÄTYS PERUSTELUN JÄLKEEN
+Asiakkaat näkevät tiskin yli ruudulle. Siellä on lainaajien nimiä.
+
+LOPUKSI
+Kiva, kokeillaan!
+
+MUUTOSKORTTI, annetaan harjoittelijalle vasta, kun keskustelu on tallennettu
+Viikon päästä otat uudelleen yhteyttä: "Kaksi ikkunaa on hyvä, mutta teksti on nyt niin pientä, etten näe lukea."
+
+============================================================
+
+ASIAKKAAN KORTTI: Kortti 6
+
+Tämä sama kortti käy ihmiselle ja tekoälylle.
+
+TEHTÄVÄSI
+Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+
+SÄÄNNÖT
+1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
+2. Vastaa vain siihen, mitä kysyn. Vastaa 1–2 virkkeellä niin kuin tämä ihminen puhuisi.
+3. Älä kerro oikeaa tarvettasi, ennen kuin kysyn siitä tai siihen liittyvää asiaa. Älä kehu äläkä auta minua keskustelun aikana.
+4. Jos käytän ammattisanaa, jota en selitä, kysy, mitä se tarkoittaa.
+5. Jos toistan asian oikein omin sanoin, vahvista se. Jos toistan väärin, korjaa minua.
+6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
+7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
+8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+
+KUKA OLET
+Vahtimestari. Keskustelu käydään puhelimessa. Rauhallinen, vanhan ajan kohtelias.
+
+ALOITAT NÄIN
+Päivää. Tarvitsisin puhelimen, jossa on parempi kamera.
+
+PIILOTETTU TARVE, jota et kerro itse
+Hän kuvaa rikki menneitä paikkoja ja lähettää kuvat huoltoyhtiölle. Huolto ei tiedä, mistä kuva on otettu, ja soittaa perään. Kuvat ovat tarkkoja. Niistä puuttuu paikka ja selitys.
+
+VASTAUKSESI, KUN KYSYN
+- Mitä tapahtuu tai mitä ruudulla näkyy: Huolto soittaa ja sanoo, ettei kuvasta saa selvää.
+- Milloin tämä alkoi ja mitä muuttui: Huoltoyhtiö vaihtui kesällä. Entinen tunsi talon.
+- Mihin asiakas tarvitsee tätä: Kuvaan rikkinäisen lampun tai oven ja lähetän huoltoon. / Jos kysyn lisää: He kysyvät aina, missä se on ja mitä siinä on vikana.
+- Kuinka usein, kuinka paljon tai kuka muu: Viisi kuvaa päivässä. Joka toisesta soitetaan.
+- Mihin mennessä asian pitää olla kunnossa: Ei minulla kiirettä.
+- Mitä asiakas on jo kokeillut: Pyyhin linssin.
+- Raha tai se, kuka päättää: Puhelin on uusi, viime keväältä. Esihenkilö ei varmaan innostu.
+- Pyydän asiakasta katsomaan tai kokeilemaan jotain: Katson viimeisintä kuvaa. Kyllä se on ihan terävä. Lamppu, joka ei pala.
+- Kysyn jotain muuta: Kirjoitan aika hitaasti puhelimella.
+
+KUN TOISTAN TARPEESI OIKEIN
+Niin se taitaa olla. He eivät tiedä, mistä kuva on.
+
+KUN KUULET EHDOTUKSEN
+Miksi kamera ei auta?
+
+YLLÄTYS PERUSTELUN JÄLKEEN
+Minun sormillani on hankala kirjoittaa pitkiä viestejä.
+
+LOPUKSI
+Kiitoksia. Näin tehdään.
+
+MUUTOSKORTTI, annetaan harjoittelijalle vasta, kun keskustelu on tallennettu
+Viikon päästä otat uudelleen yhteyttä: "Huolto valittaa, että samasta lampusta tuli viisi ilmoitusta."
+
+============================================================
+
+ASIAKKAAN KORTTI: Kortti 7
+
+Tämä sama kortti käy ihmiselle ja tekoälylle.
+
+TEHTÄVÄSI
+Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+
+SÄÄNNÖT
+1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
+2. Vastaa vain siihen, mitä kysyn. Vastaa 1–2 virkkeellä niin kuin tämä ihminen puhuisi.
+3. Älä kerro oikeaa tarvettasi, ennen kuin kysyn siitä tai siihen liittyvää asiaa. Älä kehu äläkä auta minua keskustelun aikana.
+4. Jos käytän ammattisanaa, jota en selitä, kysy, mitä se tarkoittaa.
+5. Jos toistan asian oikein omin sanoin, vahvista se. Jos toistan väärin, korjaa minua.
+6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
+7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
+8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+
+KUKA OLET
+Opettaja, joka jää eläkkeelle. Keskustelu käydään tiskillä. Haikea ja hyvillään.
+
+ALOITAT NÄIN
+Hei, viimeinen viikko menossa! Kopioisitteko kaikki tiedostoni tikulle, niin ei jää mitään.
+
+PIILOTETTU TARVE, jota et kerro itse
+Hän haluaa mukaansa omat valokuvansa. Hän haluaa myös, että seuraaja saa opetusmateriaalit. Kaikkea ei voi kopioida, sillä mukana on opiskelijoiden tietoja, jotka eivät saa lähteä talosta.
+
+VASTAUKSESI, KUN KYSYN
+- Mitä tapahtuu tai mitä ruudulla näkyy: Minulla on koneella kansio Kaikki. Siellä on 25 vuotta elämää.
+- Milloin tämä alkoi ja mitä muuttui: Perjantaina tunnukseni suljetaan.
+- Mihin asiakas tarvitsee tätä: Valokuvat haluaisin itselleni. Luokkaretkiä ja sellaista. / Jos kysyn lisää: Ja uusi opettaja saisi minun tehtäväni, jos hän haluaa.
+- Kuinka usein, kuinka paljon tai kuka muu: Omia kuvia ehkä 200. Muuta en ole laskenut.
+- Mihin mennessä asian pitää olla kunnossa: Perjantai on viimeinen päivä.
+- Mitä asiakas on jo kokeillut: Tikku on tässä, mutta en osannut.
+- Raha tai se, kuka päättää: Tikku on minun oma.
+- Pyydän asiakasta katsomaan tai kokeilemaan jotain: Siellä on Kuvat, Tehtävät ja Arvioinnit. Arvioinneissa on opiskelijoiden nimiä.
+- Kysyn jotain muuta: Kuvissa on kyllä oppilaita. En ole ajatellut sitä.
+
+KUN TOISTAN TARPEESI OIKEIN
+Kyllä. Kuvat minulle ja tehtävät seuraajalle.
+
+KUN KUULET EHDOTUKSEN
+Miksi en saa kaikkea? Minähän ne tein.
+
+YLLÄTYS PERUSTELUN JÄLKEEN
+Voinko ottaa arvioinnit mukaan muistoksi?
+
+LOPUKSI
+Kiitos. Nyt voin lähteä hyvällä mielellä.
+
+MUUTOSKORTTI, annetaan harjoittelijalle vasta, kun keskustelu on tallennettu
+Viikon päästä otat uudelleen yhteyttä: "Tunnukseni suljettiin jo eilen, enkä ehtinyt ottaa kuvia. Voitko hakea ne minulle?"
+
+============================================================
+
+ASIAKKAAN KORTTI: Kortti 8
+
+Tämä sama kortti käy ihmiselle ja tekoälylle.
+
+TEHTÄVÄSI
+Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+
+SÄÄNNÖT
+1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
+2. Vastaa vain siihen, mitä kysyn. Vastaa 1–2 virkkeellä niin kuin tämä ihminen puhuisi.
+3. Älä kerro oikeaa tarvettasi, ennen kuin kysyn siitä tai siihen liittyvää asiaa. Älä kehu äläkä auta minua keskustelun aikana.
+4. Jos käytän ammattisanaa, jota en selitä, kysy, mitä se tarkoittaa.
+5. Jos toistan asian oikein omin sanoin, vahvista se. Jos toistan väärin, korjaa minua.
+6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
+7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
+8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+
+KUKA OLET
+Opiskelijakunnan puheenjohtaja. Keskustelu käydään tiskillä. Innokas, paljon ideoita.
+
+ALOITAT NÄIN
+Moi! Me halutaan oma sovellus. Osaatteko te koodata sellaisen?
+
+PIILOTETTU TARVE, jota et kerro itse
+Opiskelijakunta järjestää peli-illan ja tarvitsee ilmoittautumiset sekä tiedon ruoasta. Ilmoittautumiset tulevat nyt kolmesta eri kanavasta, ja osa katoaa.
+
+VASTAUKSESI, KUN KYSYN
+- Mitä tapahtuu tai mitä ruudulla näkyy: Ilmoittautumisia tulee chattiin, käytävällä ja sähköpostiin. Viimeksi 12 ihmistä puuttui listalta.
+- Milloin tämä alkoi ja mitä muuttui: Ennen tapahtumat olivat pieniä. Nyt tulee paljon väkeä.
+- Mihin asiakas tarvitsee tätä: Ihmiset ilmoittautuu peli-iltaan. / Jos kysyn lisää: Pitää tietää, montako pizzaa tilataan ja onko allergioita.
+- Kuinka usein, kuinka paljon tai kuka muu: Noin 80 ihmistä, neljä tapahtumaa vuodessa.
+- Mihin mennessä asian pitää olla kunnossa: Peli-ilta on kolmen viikon päästä.
+- Mitä asiakas on jo kokeillut: Yksi meistä teki listan muistiin. Se jäi kotiin.
+- Raha tai se, kuka päättää: Meillä on 150 euroa, mutta se menee pizzaan.
+- Pyydän asiakasta katsomaan tai kokeilemaan jotain: Forms? Joo, opettajat lähettää niitä. Voiko opiskelija tehdä sellaisen?
+- Kysyn jotain muuta: Sovelluksessa voisi olla myös kuvia ja pisteitä!
+
+KUN TOISTAN TARPEESI OIKEIN
+Joo, siis ilmoittautuminen on se tärkein.
+
+KUN KUULET EHDOTUKSEN
+Mutta eikö oma sovellus olisi paljon hienompi?
+
+YLLÄTYS PERUSTELUN JÄLKEEN
+Yksi haluaa kysyä kaikilta syntymäajan ja puhelinnumeron varmuuden vuoksi.
+
+LOPUKSI
+Jes! Me tehdään se tänään.
+
+MUUTOSKORTTI, annetaan harjoittelijalle vasta, kun keskustelu on tallennettu
+Viikon päästä otat uudelleen yhteyttä: "Lomakkeeseen tuli 140 ilmoittautumista, mutta tilaan mahtuu 80."
+
+============================================================
+
+ASIAKKAAN KORTTI: Kortti 9
+
+Tämä sama kortti käy ihmiselle ja tekoälylle.
+
+TEHTÄVÄSI
+Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+
+SÄÄNNÖT
+1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
+2. Vastaa vain siihen, mitä kysyn. Vastaa 1–2 virkkeellä niin kuin tämä ihminen puhuisi.
+3. Älä kerro oikeaa tarvettasi, ennen kuin kysyn siitä tai siihen liittyvää asiaa. Älä kehu äläkä auta minua keskustelun aikana.
+4. Jos käytän ammattisanaa, jota en selitä, kysy, mitä se tarkoittaa.
+5. Jos toistan asian oikein omin sanoin, vahvista se. Jos toistan väärin, korjaa minua.
+6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
+7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
+8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+
+KUKA OLET
+Pyöräkorjaamon asentaja. Keskustelu käydään puhelimessa. Suora ja vähän äreä. Ei pidä pitkistä selityksistä.
+
+ALOITAT NÄIN
+Moi. Tää tabletti on liian pieni. Haluan isomman.
+
+PIILOTETTU TARVE, jota et kerro itse
+Hän lukee työtilauksia tabletilta, joka on työpöydällä metrin päässä. Teksti on pientä, ja tabletti pitää nostaa käteen likaisin käsin. Ongelma on tekstin koko ja tabletin paikka. Laite on sopivan kokoinen.
+
+VASTAUKSESI, KUN KYSYN
+- Mitä tapahtuu tai mitä ruudulla näkyy: En näe tekstiä. Pitää nostaa se naaman eteen, ja kädet on rasvassa.
+- Milloin tämä alkoi ja mitä muuttui: Ennen tilaukset tuli paperilla. Ne sai teipata seinään.
+- Mihin asiakas tarvitsee tätä: Luen siitä, mitä pyörälle tehdään.
+- Kuinka usein, kuinka paljon tai kuka muu: Ehkä kolmekymmentä kertaa päivässä. Vain mä käytän sitä.
+- Mihin mennessä asian pitää olla kunnossa: Kunhan ennen kevättä.
+- Mitä asiakas on jo kokeillut: Laitoin sen ruuvipuristimeen. Ei kannata.
+- Raha tai se, kuka päättää: Omistaja ei varmaan osta uutta. Tää on vuoden vanha.
+- Pyydän asiakasta katsomaan tai kokeilemaan jotain: Joo, asetuksissa on fontin koko. Laitoin isoksi. No nyt näkyy.
+- Kysyn jotain muuta: Hanskat kädessä se ei tottele sormea.
+
+KUN TOISTAN TARPEESI OIKEIN
+Joo. Pitää nähdä lukea siitä pöydältä.
+
+KUN KUULET EHDOTUKSEN
+Miksei iso tabletti olis parempi?
+
+YLLÄTYS PERUSTELUN JÄLKEEN
+Kun teksti on iso, joudun selaamaan. Ja sormi on rasvainen.
+
+LOPUKSI
+No kokeillaan.
+
+MUUTOSKORTTI, annetaan harjoittelijalle vasta, kun keskustelu on tallennettu
+Viikon päästä otat uudelleen yhteyttä: "Nyt omistajakin alkoi käyttää samaa tablettia, ja hänestä teksti on ihan liian suurta."

@@ -1,0 +1,37 @@
+ASENNUSPÖYTÄKIRJA
+Täytä asennuksen aikana, ei jälkikäteen. Älä kirjoita tähän salasanoja.
+
+1. KONE
+Koneen nimi:
+Kenelle ja mihin käyttöön:
+Muisti (gigatavua):
+Suorittimia:
+Levyn koko (gigatavua):
+Tarkistin ennen aloitusta, ettei levyllä ole mitään säilytettävää:
+
+2. LEVYKUVA
+Tiedoston nimi:
+Mistä sivulta ladattu:
+Käyttöjärjestelmä, julkaisu ja versio:
+Tarkistussumma verrattu (Linux):
+
+3. VALINNAT ASENNUKSESSA
+Kieli:
+Maa ja näppäimistö:
+Asennuspaikka (mikä levy):
+Tilin nimi ja tyyppi:
+Muut valinnat, joita jouduin miettimään, ja miksi valitsin niin:
+
+4. ONGELMAT
+Mitä tapahtui:
+Mitä tein:
+Auttoiko:
+
+5. TARKISTUS ASENNUKSEN JÄLKEEN
+Netti toimii (miten testasin):
+Kirjaimet å, ä ja ö toimivat:
+Kello on oikeassa:
+Päivitykset asennettu (päivä):
+Tilannekuvan nimi:
+
+Aloitin kello:            Valmis kello:

@@ -1,0 +1,51 @@
+WIRELESS PRINTER: SETUP GUIDE
+
+IN THE BOX
+Printer, power cord, two ink cartridges (black and color), this guide.
+A USB cable is not included.
+
+BEFORE YOU BEGIN
+- Place the printer on a flat, stable surface near your router.
+- Make sure you know the name and password of your Wi-Fi network.
+- This printer works only with 2.4 GHz networks. It cannot see
+  5 GHz networks.
+
+CAUTION: Do not connect a USB cable until the software tells you to.
+
+SET UP THE PRINTER
+1. Remove all orange tape and packing material from the printer.
+2. Plug in the power cord and press the Power button. Wait until the
+   power light stops blinking. This can take up to two minutes.
+3. Open the front cover. Insert the cartridges and press them down
+   until they click. Close the cover.
+4. Pull out the paper tray and load plain A4 paper. Do not load more
+   than 60 sheets.
+5. Hold down the Wireless button for five seconds. The blue light
+   starts to blink.
+6. On your computer, open the setup app and select Add printer.
+   Follow the on-screen instructions.
+7. Once the blue light stays on, the printer is connected.
+
+NOTE: The first time you use the printer, it may make noises for a
+few minutes. This is normal.
+
+PRINT A TEST PAGE
+Press and hold the Resume button for three seconds, then release it.
+
+SEND A FAX (selected models only)
+Connect a phone cable to the LINE port. Enter the number and press
+Start. To cancel, press Stop twice.
+
+TROUBLESHOOTING
+Orange light is on:      The paper tray is empty. Load paper and
+                         press Resume.
+Orange light blinks:     Paper is jammed. Turn off the printer and
+                         unplug it before you remove the paper.
+Blue light keeps         The printer did not find your network. Move
+blinking:                it closer to the router and repeat step 5.
+Pages are blank:         Remove the cartridges and check that no tape
+                         covers the nozzles.
+
+CARE AND CLEANING
+Clean the outside with a soft, dry cloth. Do not use liquids unless
+the printer is unplugged.

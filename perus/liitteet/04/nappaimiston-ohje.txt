@@ -1,0 +1,38 @@
+WIRELESS KEYBOARD: QUICK START
+
+Thank you for choosing our wireless keyboard. We hope you will enjoy
+the comfortable typing experience for many years to come.
+
+BEFORE YOU BEGIN
+Your tablet must have Bluetooth. The keyboard works with up to three
+devices, but it can be connected to only one device at a time.
+
+GET STARTED
+1. Slide the battery cover open. Insert two AAA batteries and close
+   the cover.
+2. Slide the power switch on the back to ON. The light turns green
+   for three seconds. If the light is red, replace the batteries.
+3. Press and hold key 1 for three seconds until the light blinks
+   quickly. The keyboard stays in pairing mode for two minutes.
+4. On your tablet, open Settings and turn on Bluetooth.
+5. Tap Pair new device and select the keyboard from the list.
+6. The tablet shows a six-digit code. Type the code on the keyboard
+   and press Enter.
+7. The light stops blinking and turns off when the keyboard is paired.
+
+NOTE: If the pairing fails, turn the keyboard off and on again and
+repeat steps 3 to 6.
+
+USE WITH OTHER DEVICES
+To add a second device, press and hold key 2 instead of key 1. To
+switch between devices, press key 1, 2 or 3 briefly.
+
+POWER SAVING
+The keyboard goes to sleep after ten minutes. Press any key to wake
+it up. Turn the power switch off if you do not use the keyboard for
+a long time.
+
+CAUTION: Do not use rechargeable batteries. Do not get the keyboard
+wet.
+
+The keyboard is available in black, white and forest green.

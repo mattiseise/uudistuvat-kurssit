@@ -1,0 +1,21 @@
+﻿Päivä ja kello;Käyttäjä;Paikka;Laite;Tapa;Tulos
+ma 7.9. 08.52;myyjä;Suomi;tiskin kannettava;salasana ja sovellus;onnistui
+ma 7.9. 09.10;omistaja;Suomi;toimiston pöytäkone;salasana ja sovellus;onnistui
+ma 7.9. 12.31;omistaja;Suomi;iPhone;tallennettu kirjautuminen;onnistui
+ma 7.9. 21.47;omistaja;Suomi;iPhone;salasana ja sovellus;väärä salasana
+ma 7.9. 21.48;omistaja;Suomi;iPhone;salasana ja sovellus;onnistui
+ti 8.9. 03.12;asentaja;tuntematon maa;tuntematon Windows;salasana ja sovellus;salasana oikein, pyyntö hylätty
+ti 8.9. 03.13;asentaja;tuntematon maa;tuntematon Windows;salasana ja sovellus;salasana oikein, pyyntöön ei vastattu
+ti 8.9. 03.13;asentaja;tuntematon maa;tuntematon Windows;salasana ja sovellus;salasana oikein, pyyntöön ei vastattu
+ti 8.9. 03.15;asentaja;tuntematon maa;tuntematon Windows;salasana ja sovellus;salasana oikein, pyyntö hylätty
+ti 8.9. 03.16;asentaja;tuntematon maa;tuntematon Windows;salasana ja sovellus;salasana oikein, pyyntö hylätty
+ti 8.9. 03.19;asentaja;tuntematon maa;tuntematon Windows;salasana ja sovellus;onnistui
+ti 8.9. 03.24;asentaja;tuntematon maa;tuntematon Windows;tallennettu kirjautuminen;uusi edelleenlähetyssääntö luotu
+ti 8.9. 08.49;myyjä;Suomi;tiskin kannettava;salasana ja sovellus;onnistui
+ti 8.9. 08.55;asentaja;Suomi;Android-tabletti;tallennettu kirjautuminen;onnistui
+ti 8.9. 13.05;myyjä;tuntematon maa;tuntematon Linux;salasana;väärä salasana
+ti 8.9. 13.05;omistaja;tuntematon maa;tuntematon Linux;salasana;väärä salasana
+ti 8.9. 13.06;info;tuntematon maa;tuntematon Linux;salasana;tunnusta ei ole
+ke 9.9. 09.02;myyjä;Suomi;uusi puhelin;salasana ja tekstiviesti;onnistui
+ke 9.9. 09.20;omistaja;Suomi;toimiston pöytäkone;salasana ja sovellus;onnistui
+to 10.9. 18.40;omistaja;Ruotsi;iPhone;tallennettu kirjautuminen;onnistui

@@ -1,0 +1,21 @@
+﻿Laji;Nimi;Hinta euroina;Kanta;Muistityyppi;Koko;Virran kulutus wattia;Muut tiedot
+Prosessori;Prosessori Tyyni;105;A;DDR5 tai DDR4;;65;4 ydintä, integroitu näytönohjain
+Prosessori;Prosessori Reipas;189;A;DDR5 tai DDR4;;65;8 ydintä, integroitu näytönohjain
+Prosessori;Prosessori Myrsky;329;B;DDR5;;170;12 ydintä, ei näytönohjainta
+Emolevy;Emolevy Niukka;79;A;DDR4;pieni;40;"kuvaliitännät: HDMI; yksi SSD-paikka; 2 muistipaikkaa"
+Emolevy;Emolevy Tasainen;109;A;DDR5;pieni;40;"kuvaliitännät: HDMI ja DisplayPort; yksi SSD-paikka; 2 muistipaikkaa"
+Emolevy;Emolevy Laaja;179;B;DDR5;iso;50;"kuvaliitännät: HDMI ja DisplayPort; kolme SSD-paikkaa; 4 muistipaikkaa"
+Muisti;Muisti 8;52;;DDR5;;5;yksi 8 gigatavun kampa
+Muisti;Muisti 16 vanha;59;;DDR4;;10;kaksi 8 gigatavun kampaa
+Muisti;Muisti 16;95;;DDR5;;10;kaksi 8 gigatavun kampaa
+Muisti;Muisti 32;175;;DDR5;;10;kaksi 16 gigatavun kampaa
+Tallennustila;SSD 500;55;;;;10;500 gigatavua
+Tallennustila;SSD 1000;89;;;;10;1000 gigatavua
+Jäähdytin;Jäähdytin Hiljainen;25;A;;;5;enintään 100 watin prosessorille
+Jäähdytin;Jäähdytin Suuri;59;A tai B;;;5;enintään 200 watin prosessorille
+Näytönohjain;Näytönohjain Maisema;229;;;;160;kuvaliitännät: HDMI ja kolme DisplayPortia
+Kotelo;Kotelo Kapea;59;;;pieni;0;vain pienelle emolevylle
+Kotelo;Kotelo Tilava;85;;;pieni tai iso;0;molemmille emolevyille
+Virtalähde;Virtalähde 450;55;;;;;antaa enintään 450 wattia
+Virtalähde;Virtalähde 650;85;;;;;antaa enintään 650 wattia
+Ohjelma;Windows 11;145;;;;;käyttöjärjestelmän käyttöoikeus

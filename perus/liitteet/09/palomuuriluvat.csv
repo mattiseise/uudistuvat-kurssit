@@ -1,0 +1,9 @@
+﻿Sovellus tai toiminto;Yksityinen verkko;Julkinen verkko;Mitä käyttäjä kertoi
+Tiedostojen ja tulostimien jakaminen;sallittu;sallittu;Toimiston kone jakaa hinnaston tiskin koneelle. Kannettava käy myös messuilla.
+Skannausohjelma;sallittu;ei;Tulostin lähettää skannatun paperin koneelle.
+Verkkopeli, palvelin;sallittu;sallittu;Omistajan lapsi pelasi viime kesänä. Ei enää.
+Etätukiohjelma;sallittu;sallittu;Joku asensi sen puhelimessa, kun kone oli hidas. Kukaan ei muista, kuka soitti.
+Selain;ei;ei;Kaikki käyttävät, ja kaikki sivut aukeavat.
+Musiikkiohjelma;sallittu;sallittu;Musiikki tulee netistä tiskin koneeseen.
+Videoneuvottelu;sallittu;ei;Omistaja tapaa tukun edustajan kerran kuussa.
+paivitys_helper32;ei;sallittu;Kukaan ei tunnista nimeä.
