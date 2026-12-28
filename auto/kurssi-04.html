@@ -157,6 +157,10 @@ select{border:2px solid var(--ink);border-radius:12px;color:var(--ink);padding:1
 @media(max-width:850px){.merkit,#puu,#count,#countnote,#progress{display:none}main{grid-template-columns:minmax(0,1fr)}body{font-size:17px}main{padding-top:18px}article{padding:20px 0}.ylapalkki>div:first-child{flex-wrap:nowrap;min-height:56px}.ylapalkki .osio{font-size:.9rem;padding-left:12px;border:0}.ylapalkki .merkki{display:none}.ylapalkki .suoraan{font-size:.88rem;padding:4px 14px}}
 @media(max-width:480px){article{padding:18px 0}.avaus{aspect-ratio:16/9}#navigation button{flex:1}}
 @media print{.ylapalkki,aside{display:none}}
+/* Suurennettu kuvakaappaus: Sulje pysyy näkyvissä, ja kapealla näytöllä kuva on luettava mutta ei turhan leveä. */
+dialog>button{position:sticky;top:0;left:0;z-index:1}
+@media(max-width:850px){dialog img{width:960px}}
+@media(min-width:851px){dialog img{max-width:100%;height:auto}}
 </style></head>
 <body>
 <header><div class="wrap"><div class="brand"><i class="dot"></i>Osio 04: Funktiot ja virheet: ohjelma monelle koneelle</div><span class="tag">Verkkokurssi · Esikatselu</span></div></header>
@@ -1643,7 +1647,7 @@ select{border:2px solid var(--ink);border-radius:12px;color:var(--ink);padding:1
           4,
           5
         ],
-        "html": "\u003ch3\u003eSiivous ja palautus\u003c/h3\u003e\u003cp\u003eAloita siivous vasta, kun olet näyttänyt osaamisesi.\u003c/p\u003e\u003col\u003e\n\u003cli\u003eKopioi työsi omalle koneellesi ja tarkista, että tiedostot aukeavat.\u003c/li\u003e\n\u003cli\u003ePoista ohjelma ja omat asennustiedostosi koneista. Voit myös palata tilannevedokseen \u003ccode\u003eEnnen kausikoneita\u003c/code\u003e, kun palautat siihen kaikki kolme Windows-konetta.\u003c/li\u003e\n\u003c/ol\u003e\u003cp\u003e\u003cstrong\u003ePalauta\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e\n\u003cli\u003esuunnitelma ja asennuspaketin tiedot: osoite, versio ja tarkistus\u003c/li\u003e\n\u003cli\u003eskripti ja funktiotiedosto, jos käytät sellaista\u003c/li\u003e\n\u003cli\u003etestitaulukko ja testien 1–3 lokit ja raportit\u003c/li\u003e\n\u003cli\u003eohje, peruminen ja viesti\u003c/li\u003e\n\u003cli\u003etavassa B ruututallenne.\u003c/li\u003e\n\u003c/ul\u003e\u003cp\u003e\u003cstrong\u003eJos jokin jää kesken\u003c/strong\u003e, palauta työ silti. Kirjaa testitaulukon alle, mitä puuttuu ja missä kohdassa jäit jumiin.\u003c/p\u003e\u003cp\u003e\u003cstrong\u003eValmis, kun\u003c/strong\u003e työ on palautettu ja muutos on näytetty.\u003c/p\u003e",
+        "html": "\u003ch3\u003eSiivous ja palautus\u003c/h3\u003e\u003cp\u003eAloita siivous vasta, kun olet näyttänyt osaamisesi.\u003c/p\u003e\u003col\u003e\n\u003cli\u003eKopioi työsi omalle koneellesi ja tarkista, että tiedostot aukeavat.\u003c/li\u003e\n\u003cli\u003ePoista ohjelma ja omat asennustiedostosi koneista. Voit myös palata tilannevedokseen \u003ccode\u003eEnnen kausikoneita\u003c/code\u003e, kun palautat siihen kaikki kolme Windows-konetta.\u003c/li\u003e\n\u003c/ol\u003e\u003cp\u003e\u003cstrong\u003ePalauta\u003c/strong\u003e\u003c/p\u003e\u003cul\u003e\n\u003cli\u003esuunnitelma ja asennuspaketin tiedot: osoite, versio ja tarkistus\u003c/li\u003e\n\u003cli\u003eskripti ja funktiotiedosto, jos käytät sellaista\u003c/li\u003e\n\u003cli\u003etestitaulukko ja testien 1–3 lokit ja raportit\u003c/li\u003e\n\u003cli\u003eohje, peruminen ja viesti\u003c/li\u003e\n\u003cli\u003etavassa B ruututallenne.\u003c/li\u003e\n\u003c/ul\u003e\u003cp\u003ePalauta tiedostot itslearningissa suoritukseen, jonka nimi on \u003cstrong\u003e01 Arvioitava tehtävä: Joulun kausikoneet\u003c/strong\u003e.\u003c/p\u003e\u003cp\u003e\u003cstrong\u003eJos jokin jää kesken\u003c/strong\u003e, palauta työ silti. Kirjaa testitaulukon alle, mitä puuttuu ja missä kohdassa jäit jumiin.\u003c/p\u003e\u003cp\u003e\u003cstrong\u003eValmis, kun\u003c/strong\u003e työ on palautettu ja muutos on näytetty.\u003c/p\u003e",
         "tausta": {
           "nimi": "Mitä palautat ja milloin työ on valmis?",
           "html": "\u003cp\u003eJärjestelmävastaava päättää testiesi perusteella, saako skriptin suorittaa Sukkasadon oikeissa koneissa torstaina. Hän ei istu vieressäsi. Hän näkee taulukon, lokin ja ohjeen.\u003c/p\u003e\u003cp\u003e\u003cstrong\u003eTekoäly:\u003c/strong\u003e säännöt ovat samat kuin skriptiä tehdessäsi. Yksittäisen virheen tai komennon saat selvittää, koko ratkaisua et pyydä. Testien tulokset tulevat omista koneistasi.\u003c/p\u003e",
@@ -1682,7 +1686,7 @@ select{border:2px solid var(--ink);border-radius:12px;color:var(--ink);padding:1
 'use strict'
 const $=id=>document.getElementById(id)
 const data=JSON.parse($('data').textContent), media=JSON.parse($('media').textContent)
-const key='vkp-aae30a7dcb571145446c0b66', lessons=$('lesson'), jump=$('jump')
+const key='vkp-d8100cc1dd48bd86c24bff4f', lessons=$('lesson'), jump=$('jump')
 const NIMET={"video": "Video", "teksti": "Teksti", "pohdinta": "Pohdinta", "kuvasarja": "Kuvasarja", "kokeilu": "Kokeilu", "testi": "Testi", "tehtava": "Tehtävä", "arvioitava": "Arvioitava tehtävä", "ohje": "Ohje"}
 // Aktiviteetin kuva. Nimi lukee aina vieressä, joten ruudunlukija ohittaa kuvan.
 const KUVAT={
