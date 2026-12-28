@@ -2990,7 +2990,8 @@ talteen();window.addEventListener('pagehide',save);{const m=location.hash.match(
  const reitilla=(l=state.l,j=state.j)=>!l&&!j||ryhmat().some(g=>onko(g,l,j))
  const rajattu=()=>!!valittu()&&!state.reitti.kaikki&&reitilla()
  const avaa=g=>g.linkki?location.href=g.linkki:go(g.l,g.js[0])
- const valmis=g=>g.linkki?askelTehty(g.k):g.js.every(j=>state.done[g.l+'.'+j])
+ const vapaa=(l,j)=>{const s=data[l].jaksot[j];return s.valinta==='vapaaehtoinen'||!!s.merkit?.includes('VAPAAEHTOINEN')}
+ const valmis=g=>g.linkki?askelTehty(g.k):(p=>(p.length?p:g.js).every(j=>state.done[g.l+'.'+j]))(g.js.filter(j=>!vapaa(g.l,j)))
  const kokoOsa=g=>g.js.length>=data[g.l].jaksot.length-1
  const nimi=g=>{
   if(g.linkki)return valittu().askeleet[g.k].teksti
@@ -3054,15 +3055,22 @@ talteen();window.addEventListener('pagehide',save);{const m=location.hash.match(
   osat.forEach(([g,j])=>{const s=data[g.l].jaksot[j],b=el('button','','plain');b.append(kuva(s.tyyppi),document.createTextNode('Kohta '+(g.k+1)+': '+(s.otsikko||s.nimi)));b.onclick=()=>go(g.l,j);dest.append(b)})
  }
 
+ // Osan 1 tiedot ovat aloitussivulla. Ne näkyvät vain, jos osa 1 kuuluu valittuun tapaan.
+ const rajaaAlku=()=>{
+  const c=$('content'),pois=rajattu()&&!ryhmat().some(g=>g.l===0&&kokoOsa(g))
+  c.querySelectorAll('.eikuulu').forEach(x=>x.classList.remove('eikuulu'))
+  if(!pois)return
+  const osa=[...c.querySelectorAll('details')].find(x=>x.firstChild.textContent==='Ensimmäisen osan ohje ja ajankäyttö')
+  if(osa)return osa.classList.add('eikuulu')
+  for(let x=[...c.children].find(x=>/^Tietoa tästä osasta/.test(x.textContent.trim()));x;x=x.nextElementSibling)x.classList.add('eikuulu')
+ }
+ let edellinen=null
  const vanhaNappi=seuraavaNappi
  seuraavaNappi=function(){
   vanhaNappi();valikko()
   const {l,j}=state,on=rajattu(),alku=!l&&!j,c=$('content'),r=valittu()
-  // Osan 1 tiedot ovat aloitussivulla. Ne näkyvät vain, jos osa 1 kuuluu valittuun tapaan.
-  if(alku){
-   const p=[...c.children].find(x=>/^Tietoa tästä osasta/.test(x.textContent.trim())),pois=on&&!r.askeleet.some(a=>a.osa&&!a.l)
-   for(let x=p;x;x=x.nextElementSibling)x.classList.toggle('eikuulu',pois)
-  }
+  if(alku)rajaaAlku()
+  edellinen=null
   if(!on)return
   const lista=ryhmat(),flat=[{l:0,j:0},...lista.flatMap(g=>g.linkki?[{...g,g}]:g.js.map(j=>({g,k:g.k,l:g.l,j})))]
   const i=flat.findIndex(x=>x.l===l&&x.j===j),x=flat[i],uusi=flat[i+1],ennen=flat[i-1],s=data[l].jaksot[j],nappi=$('next')
@@ -3094,7 +3102,7 @@ talteen();window.addEventListener('pagehide',save);{const m=location.hash.match(
     save();uusi?siirry(uusi):go(0,0)
    }
   }
-  $('prev').disabled=!ennen;$('prev').onclick=()=>{let n=i-1;while(n>0&&flat[n].linkki)n--;siirry(flat[n])}
+  $('prev').disabled=!ennen;$('prev').onclick=edellinen=()=>{let n=i-1;while(n>0&&flat[n].linkki)n--;siirry(flat[n])}
   $('finished').hidden=!!uusi;loppu()
  }
  // Kohdan ohje muotoiluineen ja linkkeineen, jotta esimerkiksi tarvittava tiedosto aukeaa suoraan kohdasta.
@@ -3102,6 +3110,13 @@ talteen();window.addEventListener('pagehide',save);{const m=location.hash.match(
   const li=[...juuri.querySelectorAll('li')];reitit.forEach(r=>r.askeleet.forEach(a=>{a.html=li.find(x=>!x.querySelector('ol')&&x.textContent.trim()===a.teksti)?.innerHTML}))}
  // Pelkkä tallennusohje ei ole oma kohtansa, vaan se kuuluu seuraavan kohdan alkuun.
  reitit.forEach(r=>{for(let i=r.askeleet.length-2;i>=0;i--){const a=r.askeleet[i],b=r.askeleet[i+1];if(/^Tallenna /.test(a.teksti)&&!a.osa){b.teksti=a.teksti+' '+b.teksti;b.html=(a.html||a.teksti)+' '+(b.html||b.teksti);r.askeleet.splice(i,1)}}})
+ const vanhaPiirto=render
+ render=function(move=true){vanhaPiirto(move);if(!state.l&&!state.j)rajaaAlku();if(edellinen)$('prev').onclick=edellinen}
+ // Uusi moottori laskee edistymisen kohdan vaiheista. Lasketaan vain ne vaiheet, jotka opiskelija näkee.
+ if(typeof reitinVaiheet==='function'){
+  const vanhat=reitinVaiheet
+  reitinVaiheet=function(k){const oma=ryhmat().filter(g=>g.k===k&&!g.linkki).flatMap(g=>g.js.map(j=>[g.l,j])),p=oma.filter(([l,j])=>!vapaa(l,j));return p.length?p:oma.length?oma:vanhat(k)}
+ }
  const vanhaAskel=askeleeseen
  askeleeseen=function(a){
   const k=valittu().askeleet.indexOf(a),g=state.reitti.kaikki||a.linkki?null:ryhmat().find(x=>x.k===k)
