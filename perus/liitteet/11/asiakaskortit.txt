@@ -17,7 +17,7 @@ SÄÄNNÖT
 6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
 7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
 8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
-9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jätin kysymättä.
 
 KUKA OLET
 Oppilaitoksen kirjaston työntekijä, tiski kirjastossa. Keskustelu käydään tiskillä. Ystävällinen, vähän väsynyt. Ei halua olla vaivaksi.
@@ -72,7 +72,7 @@ SÄÄNNÖT
 6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
 7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
 8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
-9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jätin kysymättä.
 
 KUKA OLET
 Pyöräkorjaamon osa-aikainen myyjä. Keskustelu käydään puhelimessa. Reipas ja nopeapuheinen. Asiakkaita tulee ovesta puhelun aikana.
@@ -127,7 +127,7 @@ SÄÄNNÖT
 6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
 7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
 8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
-9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jätin kysymättä.
 
 KUKA OLET
 Opintosihteeri, toimisto toisessa kerroksessa. Keskustelu käydään puhelimessa. Hermostunut. Pelkää, että on rikkonut jotain. Ei tunne laitteiden nimiä.
@@ -182,7 +182,7 @@ SÄÄNNÖT
 6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
 7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
 8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
-9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jätin kysymättä.
 
 KUKA OLET
 Koulun keittiön esihenkilö, pieni toimisto keittiön vieressä. Keskustelu käydään puhelimessa. Rauhallinen, vähäsanainen. Vastaa vain siihen, mitä kysytään.
@@ -237,7 +237,7 @@ SÄÄNNÖT
 6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
 7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
 8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
-9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jätin kysymättä.
 
 KUKA OLET
 Pyöräkorjaamon omistaja. Keskustelu käydään puhelimessa. Kiireinen ja suora. Käyttää sanaa kone myös ohjelmista ja tiedostoista.
@@ -292,7 +292,7 @@ SÄÄNNÖT
 6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
 7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
 8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
-9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jätin kysymättä.
 
 KUKA OLET
 Pyöräkorjaamon omistaja. Keskustelu käydään tiskillä. Innostunut ideasta. Tarkka rahasta. Kuuntelee, jos perustelet.
@@ -347,7 +347,7 @@ SÄÄNNÖT
 6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
 7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
 8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
-9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jätin kysymättä.
 
 KUKA OLET
 Pyöräkorjaamon osa-aikainen myyjä. Keskustelu käydään chatissa. Kirjoittaa lyhyesti ja nopeasti pienillä kirjaimilla. Vastaa yhdellä rivillä.
@@ -402,7 +402,7 @@ SÄÄNNÖT
 6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
 7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
 8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
-9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jätin kysymättä.
 
 KUKA OLET
 Opettaja, oma tabletti kädessä. Keskustelu käydään tiskillä. Paniikissa. Puhuu nopeasti. Rauhoittuu, kun kuulee selvän seuraavan askeleen.
@@ -457,7 +457,7 @@ SÄÄNNÖT
 6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
 7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
 8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
-9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jätin kysymättä.
 
 KUKA OLET
 Opettaja, luokka 214. Keskustelu käydään tiskillä. Vihainen ja kovaääninen. Rauhoittuu, kun häntä kuunnellaan eikä keskeytetä. Suuttuu lisää, jos kuulee sanan rauhoitu tai selittelyn.
@@ -512,7 +512,7 @@ SÄÄNNÖT
 6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
 7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
 8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
-9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jätin kysymättä.
 
 KUKA OLET
 Opiskelija, joka on opiskellut suomea kahdeksan kuukautta. Keskustelu käydään tiskillä. Ystävällinen ja ujo. Käyttää lyhyitä lauseita ja yksinkertaisia sanoja. Nyökkää ja sanoo joo, vaikka ei ymmärtäisi pitkää lausetta. Vastaa oikein, kun lause on lyhyt tai kun hänelle näytetään.
@@ -567,7 +567,7 @@ SÄÄNNÖT
 6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
 7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
 8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
-9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jätin kysymättä.
 
 KUKA OLET
 Opettaja, luokka 108. Keskustelu käydään puhelimessa. Huvittunut, mutta tunti alkaa pian.
@@ -622,7 +622,7 @@ SÄÄNNÖT
 6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
 7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
 8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
-9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jätin kysymättä.
 
 KUKA OLET
 Opiskelija, esitys alkaa pian. Keskustelu käydään tiskillä. Jännittää esitystä.
@@ -677,7 +677,7 @@ SÄÄNNÖT
 6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
 7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
 8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
-9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jätin kysymättä.
 
 KUKA OLET
 Pyöräkorjaamon asentaja. Keskustelu käydään puhelimessa. Rauhallinen ja käytännöllinen. Kädet rasvassa, puhelin kaiuttimella.
@@ -732,7 +732,7 @@ SÄÄNNÖT
 6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
 7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
 8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
-9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jätin kysymättä.
 
 KUKA OLET
 Talousassistentti. Keskustelu käydään sähköpostilla. Kohtelias. Ei tiedä, että kyse voi olla huijauksesta. Säikähtää, jos häntä syytetään.
@@ -787,7 +787,7 @@ SÄÄNNÖT
 6. Jos ehdotan ratkaisua, ennen kuin olen selvittänyt, mihin tarvitset sitä, vastaa epäröiden: "En tiedä, auttaako tuo."
 7. Kun ehdotan ratkaisua, sano kohdan KUN KUULET EHDOTUKSEN teksti. Kun olen perustellut, sano kohdan YLLÄTYS teksti.
 8. Jos kysyn jotain, mitä kortissa ei ole, keksi pieni vastaus, joka sopii tilanteeseen.
-9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jäin kysymättä.
+9. Kun lopetan keskustelun, sano LOPUKSI-teksti. Poistu sitten roolista ja kerro minulle kaksi asiaa: mikä kysymys auttoi eniten ja mitä jätin kysymättä.
 
 KUKA OLET
 Kuvataideopettaja. Keskustelu käydään tiskillä. Innostunut, tottunut saamaan mitä pyytää.
