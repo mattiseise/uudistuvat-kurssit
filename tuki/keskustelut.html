@@ -147,7 +147,8 @@ async function kopioi(sisalto){
 // Kopioi- ja Lataa-painikkeet. Teksti haetaan vasta painettaessa, joten se on aina uusin.
 function vienti(teksti,tiedosto,kopio='Kopioi'){
  const box=el('div','','vienti'),s=tila()
- box.append(nappi(kopio,async()=>{s.textContent='';s.textContent=await kopioi(teksti())?'Teksti on kopioitu. Liitä se palautukseesi.':'Kopiointi ei onnistunut. Lataa teksti tiedostona.'}),s)
+ box.append(nappi(kopio,async()=>{s.textContent='';s.textContent=await kopioi(teksti())?'Teksti on kopioitu. Liitä se palautukseesi.':'Kopiointi ei onnistunut. Lataa teksti tiedostona.'}),
+  nappi('Lataa .txt',()=>{lataa(tiedosto,teksti());s.textContent='Tiedosto '+tiedosto+' on ladattu.'},'plain'),s)
  return box
 }
 const sekoita=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
@@ -194,7 +195,7 @@ function varmistus(nimi,kysymys,teko){
 }
 function tyhjennys(d,tapa){
  const box=el('div','','lopuksi')
- box.append(el('p',sailyy?'Teksti säilyy tässä selaimessa, vaikka päivität sivun. Se ei lähde minnekään. Jos käytät yhteistä konetta, tyhjennä luonnos, kun olet kopioinut tekstin.':'Selain ei salli tallennusta. Kopioi teksti ennen kuin suljet sivun.'),
+ box.append(el('p',sailyy?'Teksti säilyy tässä selaimessa, vaikka päivität sivun. Se ei lähde minnekään. Jos käytät yhteistä konetta, tyhjennä luonnos, kun olet kopioinut tekstin.':'Selain ei salli tallennusta. Kopioi tai lataa teksti ennen kuin suljet sivun.'),
   varmistus('Tyhjennä luonnos','Poistetaanko tämän osion luonnos? Sitä ei saa takaisin.',()=>{
    if(luonnos[d.osio])delete luonnos[d.osio][tapa]
    tallenna();nayta()
