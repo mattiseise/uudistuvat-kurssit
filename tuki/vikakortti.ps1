@@ -286,7 +286,7 @@ catch {
     try { $ennallaan = Test-Korjattu $vika } catch { $ennallaan = $false }
     if ($ennallaan) { Remove-Item -Path $Tila -ErrorAction SilentlyContinue }
     Write-Loki 'Vian tekeminen epäonnistui.'
-    Write-Host 'Vian tekeminen epäonnistui. Kysy opettajalta neuvoa ja näytä tämä ilmoitus:' -ForegroundColor Red
+    Write-Host 'Vian tekeminen epäonnistui. Katso tehtävän ohjeesta, mitä teet nyt. Ilmoitus on tämä:' -ForegroundColor Red
     Write-Host $virhe
     if (-not $ennallaan) {
         Write-Host 'Osa muutoksesta ehti tapahtua. Palauta asetus: .\vikakortti.ps1 -Palauta'
