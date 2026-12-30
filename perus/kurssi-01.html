@@ -199,7 +199,7 @@ main>button.op-avaa-puu{display:none}
   .polkunapit .plain{padding:8px 11px;font-size:.88rem}
   #reitti{margin-top:8px;margin-bottom:12px}
 }
-</style></head>
+</style><meta name="opintojarjestys" content="1"></head>
 <body>
 <header><div class="wrap"><div class="brand"><i class="dot"></i>Ensimmäiset päivät: tiedostot, viestit ja yhteinen työ</div><span class="tag">Verkkokurssi · Esikatselu</span></div></header>
 
@@ -4128,7 +4128,7 @@ talteen();window.addEventListener('pagehide',save);render(false);{const m=locati
   return koko(l)
  }
  const ryhmat=()=>{
-  const a=valittu()?.askeleet||[],nahty=new Set(['0.0']),ulos=[]
+  const a=valittu()?.askeleet||[],nahty=new Set(opJohdanto()?[]:['0.0']),ulos=[]
   const lisaa=(k,l,js)=>{js=js.filter(j=>!nahty.has(l+'.'+j));js.forEach(j=>nahty.add(l+'.'+j));if(js.length)ulos.push({k,l,js})}
   a.forEach((x,k)=>{
    if(x.linkki)return ulos.push({k,linkki:x.linkki,js:[]})
@@ -4177,13 +4177,13 @@ talteen();window.addEventListener('pagehide',save);render(false);{const m=locati
   ;[...steps.children].forEach((b,i)=>{const n=js.indexOf(i);if(n<0)return b.remove();const em=b.querySelector('em');em.textContent=em.textContent.replace(/^\d+/,n+1)})
   ;[...jump.options].forEach(o=>{const n=js.indexOf(+o.value);if(n<0)o.remove();else o.textContent=o.textContent.replace(/\d+/,n+1)});jump.value=j
   const monta=js.length>1;steps.hidden=!monta;jump.hidden=document.querySelector('label[for=jump]').hidden=!monta
-  document.querySelector('main').append(steps);puu.replaceChildren();valinta.replaceChildren(new Option('Näin etenet','-1'))
+  document.querySelector('main').append(steps);puu.replaceChildren();valinta.replaceChildren();if(!opJohdanto())valinta.add(new Option('Näin etenet','-1'))
   const rivi=(merkki,teksti,lisa,nykyinen,tehty,avaus)=>{
    const li=el('li'),b=el('button','','blokki'),n=el('i');n.append(tehty?kuva('tehty'):merkki)
    b.append(n,el('b',teksti),el('span',lisa));if(tehty)b.append(el('span','Tehty','sr'));if(nykyinen)b.setAttribute('aria-current','step')
    b.onclick=avaus;li.append(b);puu.append(li);return [li,b]
   }
-  rivi(kuva('ohje'),'Näin etenet',valittu().nimi,!l&&!j,!!state.done['0.0'],()=>go(0,0))
+  if(!opJohdanto())rivi(kuva('ohje'),'Näin etenet',valittu().nimi,!l&&!j,!!state.done['0.0'],()=>go(0,0))
   lista.forEach((g,i)=>{
    const tehty=valmis(g),lisa=g.linkki?'Toinen sivu':g.js.length>1?g.js.filter(x=>state.done[g.l+'.'+x]).length+' / '+g.js.length:NIMET[data[g.l].jaksot[g.js[0]].tyyppi]
    const [li,b]=rivi(String(g.k+1),nimi(g),lisa,g===nyt,tehty,()=>avaa(g))
@@ -4221,11 +4221,11 @@ talteen();window.addEventListener('pagehide',save);render(false);{const m=locati
  const vanhaNappi=seuraavaNappi
  seuraavaNappi=function(){
   vanhaNappi();valikko()
-  const {l,j}=state,on=rajattu(),alku=!l&&!j,c=$('content'),r=valittu()
+  const {l,j}=state,on=rajattu(),alku=!l&&!j&&!opJohdanto(),c=$('content'),r=valittu()
   if(alku)rajaaAlku()
   edellinen=null
   if(!on)return
-  const lista=ryhmat(),flat=[{l:0,j:0},...lista.flatMap(g=>g.linkki?[{...g,g}]:g.js.map(j=>({g,k:g.k,l:g.l,j})))]
+  const lista=ryhmat(),flat=[...(opJohdanto()?[]:[{l:0,j:0}]),...lista.flatMap(g=>g.linkki?[{...g,g}]:g.js.map(j=>({g,k:g.k,l:g.l,j})))]
   const i=flat.findIndex(x=>x.l===l&&x.j===j),x=flat[i],uusi=flat[i+1],ennen=flat[i-1],s=data[l].jaksot[j],nappi=$('next')
   const siirry=y=>y.linkki?location.href=y.linkki:go(y.l,y.j)
   $('where').textContent=x.g&&x.g.js.length>1?'Vaihe '+(x.g.js.indexOf(j)+1)+' / '+x.g.js.length:''
@@ -4278,10 +4278,30 @@ talteen();window.addEventListener('pagehide',save);render(false);{const m=locati
   avaa(g)
  }
  const tyyli=el('style','.eikuulu,#steps[hidden],aside select[hidden],aside label[hidden],.polkunapit[hidden]{display:none!important}.polkunapit{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}#puu .blokki[aria-current]{background:var(--sand);box-shadow:inset 0 0 0 2px var(--ink)}#reitti a{color:inherit}#kohta,label[for=kohta]{display:none}@media(max-width:850px){#kohta,label[for=kohta]{display:block}#kohta{width:100%}}');document.head.append(tyyli)
+
+ function opJohdanto(){return state.reitti?.nro===0}
+ // Lisäykset viittaavat alkuperäisiin tunnisteisiin. Osien sisäiset vaiheet,
+ // vastaukset ja muistiinpanot säilyvät. Kohdan numero muuttuu vain valitulla polulla.
+ function opValmistele(lisat) {
+   reitit.forEach((r,nro)=>{
+     const omat=lisat.filter(([t])=>t===nro);
+     if (!omat.length) return;
+     const vanhat=r.askeleet;
+     r.askeleet=vanhat.flatMap((a,k)=>[...omat.filter(([,i])=>i===k).map(([, ,x])=>x),a]);
+     const tila=state.reitti;
+     if (tila?.nro===nro && !tila.opEsitiedot) {
+       const tehty={};
+       vanhat.forEach((a,k)=>{if(tila.tehty?.[k])tehty[r.askeleet.indexOf(a)]=true});
+       tila.tehty=tehty;
+       tila.opEsitiedot=true;
+     }
+   });
+ }
  // Ryhmät, niiden vaiheet ja järjestys tulevat kurssin omasta polku.js:stä.
  function opAvaa(nro) {
    const sama = state.reitti?.nro === nro;
    valitse(nro);
+   state.reitti.opEsitiedot=true;
    delete state.reitti.kaikki;
    const osat = ryhmat().filter(g => !g.linkki && g.js.length);
    if (!osat.length) return;
@@ -4308,8 +4328,9 @@ talteen();window.addEventListener('pagehide',save);render(false);{const m=locati
    opVaihda(i);
  }, true);
 
- const opAsetukset = {"kurssi": "perus", "numero": "01", "seuraava": "02", "nimet": ["Asia on minulle uusi", "Osaan jo jonkin verran", "Hallitsen asian jo"]};
+ const opAsetukset = {"kurssi": "perus", "numero": "01", "seuraava": "02", "nimet": ["Asia on minulle uusi", "Osaan jo jonkin verran", "Hallitsen asian jo"], "lisat": [], "johdanto": [["", "Aloitat harjoittelun Help Deskissä. Ensimmäinen asiakkaasi on pyöräkorjaamo. Sen tiedostot ovat sekaisin, ja sinun tehtäväsi on saada ne järjestykseen."], ["Miten opiskelet?", "Kurssilla on 12 osiota. Etene järjestyksessä, sillä käytät aiempia töitä myöhemmin. Tässä osiossa perustat Harjoittelijan vihon, tutustut työpaikkaan ja harjoittelet tiedostojen käsittelyä ja viestintää."], ["", "Lue vähän kerrallaan. Sulje sitten ohje ja kokeile itse. Jos jokin vaihe unohtuu, tiedät, mitä kannattaa kerrata."], ["Mitä jos harjoitus jää kesken?", "Merkintä PAKOLLINEN EI ARVIOIDA tarkoittaa, että teet polkuusi kuuluvan harjoituksen itse. Jos jäät jumiin, kirjaa vihkoon, mitä kokeilit ja mihin jäit. Voit kysyä apua, jatkaa seuraavaan vaiheeseen ja palata asiaan myöhemmin."], ["Miten työ arvioidaan?", "Jokaisen osion lopussa palautat yhden arvioitavan tehtävän. Taso S- tarkoittaa, että työ on hyväksytty, vaikka siinä on vielä parannettavaa. Lue palaute ja hyödynnä sitä seuraavassa työssä."]]};
  reitit.forEach((r,i)=>{r.nimi=opAsetukset.nimet[i] || r.nimi});
+ if (opAsetukset.lisat?.length) opValmistele(opAsetukset.lisat);
  const opValinta = location.hash.match(/^#aloitus-([123])$/);
  const opSivu = document.querySelector('main > aside');
  const opNayta = el('button','','plain op-avaa-puu');
@@ -4357,7 +4378,7 @@ talteen();window.addEventListener('pagehide',save);render(false);{const m=locati
    });
    opDialogi.showModal();
  };
- // Vanha tunniste 0.0 on yhä käytettävissä ohjeena. Sen avaaminen ei ole edellytys.
+ // Ohje, josta kysytään, on oma vaihe ennen kertausta.
  const opPiirra=render;
  render=function(move=true){
    opPiirra(move);
@@ -4365,16 +4386,29 @@ talteen();window.addEventListener('pagehide',save);render(false);{const m=locati
    const c=$('content');
    const alussa=opAlussa();
    document.body.classList.toggle('op-alkuohje', !!alussa && state.j===0 && state.l!==0);
-   if (alussa && s.nimi==='Muistatko? Kurssin kulku') {
-     const ohje=el('div','','op-luku');
-     ohje.append(el('b','Lue ensin'));
-     ohje.append(el('p',opAsetukset.kurssi==='tuki'
-       ? 'Kokeile ensin itse ja katso vasta sitten mallia. Palautuksen nimen alussa on arvioitavan tehtävän numero. Kurssin viimeisessä osiossa tarvitset aiemmin rakentamaasi palvelinta.'
-       : 'Kokeile tehdä asia itse ilman mallia. Jos harjoitus jää kesken, kirjoita muistiin, mihin jäit. Voit jatkaa eteenpäin ja palata siihen myöhemmin. Arvioinnissa S− tarkoittaa hyväksyttyä työtä, jossa on vielä parannettavaa.'));
-     const a=el('a','Kurssin opiskeluohjeet');
-     a.href='index.html#ohje';a.target='_blank';a.rel='noopener';
-     ohje.append(a);
-     c.prepend(ohje);
+   if (opAsetukset.johdanto && opValittu()===0 && !state.l && !state.j) {
+     const osa=document.querySelector('p.polku b');
+     if (osa) osa.textContent=data[0].nimi;
+     $('title').textContent='Näin etenet';
+     $('prev').disabled=true;
+     document.body.classList.add('op-alkuohje');
+     const ohje=el('section','','op-johdanto');
+     for (const [otsikko, teksti] of opAsetukset.johdanto) {
+       if (otsikko) ohje.append(el('h2',otsikko));
+       ohje.append(el('p',teksti));
+     }
+     const loppu=el('div','','op-luku');
+     loppu.append(el('b','Seuraavaksi'),el('p','Kokeile, miten kurssin ohjeet jäivät mieleesi. Saat palautteen jokaiseen vastaukseen. Kertaus ei vaikuta arviointiin.'));
+     const lisat=el('details');
+     lisat.append(el('summary','Osion tarkemmat ohjeet ja ajankäyttö'));
+     for (const x of [...c.children]) {
+       if (!x.matches('.askeleet,.reitit') && !x.querySelector('.reitit') && !x.hidden) lisat.append(x);
+     }
+     c.replaceChildren(ohje,lisat,loppu);
+     $('next').textContent='Muistatko? Kurssin kulku →';
+   } else if (opAsetukset.johdanto && state.l===0 && state.j===1) {
+     const intro=$('quiz').querySelector('p');
+     if (intro) intro.textContent='Vastaa kolmeen kysymykseen kurssin ohjeista. Saat palautteen vastauksistasi. Kertaus ei vaikuta arviointiin.';
    }
    if (opValittu() !== null && !$('finished').hidden && !$('next').textContent.includes('Kohtaan')) {
      const nro=opAsetukset.seuraava;
@@ -4387,6 +4421,9 @@ talteen();window.addEventListener('pagehide',save);render(false);{const m=locati
    }
  };
  if (opValinta) opAvaa(Number(opValinta[1])-1);
+ // Myös vanhasta tallennuksesta aloittava saa ohjeen ennen vastaamatonta alkukertausta.
+ if (opAsetukset.johdanto && opValittu()===0 && state.l===0 && state.j===1 &&
+     !state.done['0.0'] && !state.done['0.1'] && !state.answers['0.1']?.some(Number.isInteger) && !state.scores['0.1']) state.j=0;
  render(false);
  if (opValinta) save();
 

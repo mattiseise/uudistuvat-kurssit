@@ -178,7 +178,7 @@ main>button.op-avaa-puu{display:none}
   .polkunapit .plain{padding:8px 11px;font-size:.88rem}
   #reitti{margin-top:8px;margin-bottom:12px}
 }
-</style></head>
+</style><meta name="opintojarjestys" content="1"></head>
 <body>
 <header><div class="wrap"><div class="brand"><i class="dot"></i>Osio 02: Tekoäly työkaluna ja oma apuri</div><span class="tag">Verkkokurssi</span></div></header>
 <p class="luonnos" role="note">Luonnos. Teksteihin voi tulla vielä muutoksia.</p>
@@ -2172,7 +2172,7 @@ talteen();window.addEventListener('pagehide',save);render(false)
 // alkuperäisinä, jotta muistiinpanot, keskustelut ja suorat linkit säilyvät.
 const reitit = [
   {kenelle:'Lue esimerkit ja tee harjoitukset järjestyksessä.'},
-  {kenelle:'Tee harjoitukset ja tarkista osaamisesi kysymyksillä.'},
+  {kenelle:'Kertaa ydinkohdat, vastaa kysymyksiin ja tee harjoitukset.'},
   {kenelle:data.some(o=>o.jaksot.some(s=>s.tyyppi==='arvioitava'))
       ? 'Siirry arvioitavan tehtävän ohjeisiin.' : 'Tee valmiin osan käytännön tehtävät.'}
 ];
@@ -2183,7 +2183,14 @@ const opListat = reitit.map((_,nro)=>data.map((o,l)=>{
     if(nro===0) return l===0 && j===0 ? [] : [j];
     if(arvio) return [j];
     if(nro===2 && opArvio) return [];
-    return s.tyyppi==='tehtava' || (nro===1 && s.tyyppi==='testi') ? [j] : [];
+    if(s.tyyppi==='tehtava') return [j];
+    if(nro!==1) return [];
+    if(s.tyyppi==='testi') return [j];
+    // Tuo kysymysten pohjana oleva teksti tai esimerkki mukana myös lyhyelle polulle.
+    if(!j || s.tyyppi!=='teksti') return [];
+    let seuraava=j+1;
+    while(o.jaksot[seuraava]?.tyyppi==='teksti') seuraava++;
+    return j===1 || o.jaksot[seuraava]?.tyyppi==='testi' ? [j] : [];
   });
   return {l,js};
 }).filter(g=>g.js.length));
@@ -2283,8 +2290,9 @@ render=function(move=true){
   }
 };
 
- const opAsetukset = {"kurssi": "teko", "numero": "02", "seuraava": "03", "nimet": ["Asia on minulle uusi", "Osaan jo jonkin verran", "Hallitsen asian jo"]};
+ const opAsetukset = {"kurssi": "teko", "numero": "02", "seuraava": "03", "nimet": ["Asia on minulle uusi", "Osaan jo jonkin verran", "Hallitsen asian jo"], "lisat": [], "johdanto": null};
  reitit.forEach((r,i)=>{r.nimi=opAsetukset.nimet[i] || r.nimi});
+ if (opAsetukset.lisat?.length) opValmistele(opAsetukset.lisat);
  const opValinta = location.hash.match(/^#aloitus-([123])$/);
  const opSivu = document.querySelector('main > aside');
  const opNayta = el('button','','plain op-avaa-puu');
@@ -2332,7 +2340,7 @@ render=function(move=true){
    });
    opDialogi.showModal();
  };
- // Vanha tunniste 0.0 on yhä käytettävissä ohjeena. Sen avaaminen ei ole edellytys.
+ // Ohje, josta kysytään, on oma vaihe ennen kertausta.
  const opPiirra=render;
  render=function(move=true){
    opPiirra(move);
@@ -2340,16 +2348,29 @@ render=function(move=true){
    const c=$('content');
    const alussa=opAlussa();
    document.body.classList.toggle('op-alkuohje', !!alussa && state.j===0 && state.l!==0);
-   if (alussa && s.nimi==='Muistatko? Kurssin kulku') {
-     const ohje=el('div','','op-luku');
-     ohje.append(el('b','Lue ensin'));
-     ohje.append(el('p',opAsetukset.kurssi==='tuki'
-       ? 'Kokeile ensin itse ja katso vasta sitten mallia. Palautuksen nimen alussa on arvioitavan tehtävän numero. Kurssin viimeisessä osiossa tarvitset aiemmin rakentamaasi palvelinta.'
-       : 'Kokeile tehdä asia itse ilman mallia. Jos harjoitus jää kesken, kirjoita muistiin, mihin jäit. Voit jatkaa eteenpäin ja palata siihen myöhemmin. Arvioinnissa S− tarkoittaa hyväksyttyä työtä, jossa on vielä parannettavaa.'));
-     const a=el('a','Kurssin opiskeluohjeet');
-     a.href='index.html#ohje';a.target='_blank';a.rel='noopener';
-     ohje.append(a);
-     c.prepend(ohje);
+   if (opAsetukset.johdanto && opValittu()===0 && !state.l && !state.j) {
+     const osa=document.querySelector('p.polku b');
+     if (osa) osa.textContent=data[0].nimi;
+     $('title').textContent='Näin etenet';
+     $('prev').disabled=true;
+     document.body.classList.add('op-alkuohje');
+     const ohje=el('section','','op-johdanto');
+     for (const [otsikko, teksti] of opAsetukset.johdanto) {
+       if (otsikko) ohje.append(el('h2',otsikko));
+       ohje.append(el('p',teksti));
+     }
+     const loppu=el('div','','op-luku');
+     loppu.append(el('b','Seuraavaksi'),el('p','Kokeile, miten kurssin ohjeet jäivät mieleesi. Saat palautteen jokaiseen vastaukseen. Kertaus ei vaikuta arviointiin.'));
+     const lisat=el('details');
+     lisat.append(el('summary','Osion tarkemmat ohjeet ja ajankäyttö'));
+     for (const x of [...c.children]) {
+       if (!x.matches('.askeleet,.reitit') && !x.querySelector('.reitit') && !x.hidden) lisat.append(x);
+     }
+     c.replaceChildren(ohje,lisat,loppu);
+     $('next').textContent='Muistatko? Kurssin kulku →';
+   } else if (opAsetukset.johdanto && state.l===0 && state.j===1) {
+     const intro=$('quiz').querySelector('p');
+     if (intro) intro.textContent='Vastaa kolmeen kysymykseen kurssin ohjeista. Saat palautteen vastauksistasi. Kertaus ei vaikuta arviointiin.';
    }
    if (opValittu() !== null && !$('finished').hidden && !$('next').textContent.includes('Kohtaan')) {
      const nro=opAsetukset.seuraava;
@@ -2362,6 +2383,9 @@ render=function(move=true){
    }
  };
  if (opValinta) opAvaa(Number(opValinta[1])-1);
+ // Myös vanhasta tallennuksesta aloittava saa ohjeen ennen vastaamatonta alkukertausta.
+ if (opAsetukset.johdanto && opValittu()===0 && state.l===0 && state.j===1 &&
+     !state.done['0.0'] && !state.done['0.1'] && !state.answers['0.1']?.some(Number.isInteger) && !state.scores['0.1']) state.j=0;
  render(false);
  if (opValinta) save();
 
