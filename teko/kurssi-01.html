@@ -150,6 +150,34 @@ select{border:2px solid var(--ink);border-radius:12px;color:var(--ink);padding:1
 @media(max-width:850px){#puu,#count,#countnote,#progress{display:none}main{grid-template-columns:minmax(0,1fr)}body{font-size:17px}main{padding-top:18px}article{padding:20px 0}.ylapalkki>div:first-child{flex-wrap:nowrap;min-height:56px}.ylapalkki .osio{font-size:.9rem;padding-left:12px;border:0}.ylapalkki .merkki{display:none}.ylapalkki .suoraan{font-size:.88rem;padding:4px 14px}}
 @media(max-width:480px){article{padding:18px 0}.avaus{aspect-ratio:16/9}#navigation button{flex:1}}
 @media print{.ylapalkki,aside{display:none}}
+</style><meta name="opiskelupolku" content="2"><style>.op-vaihda{box-sizing:border-box;width:min(94%,600px);padding:clamp(16px,4vw,32px);border:1px solid var(--rule);border-radius:20px;background:var(--paper);color:var(--ink);font:inherit}
+.op-vaihda::backdrop{background:#12152880}
+.op-vaihda h2{margin:0;font-size:1.55rem}
+.op-vaihda .plain{width:100%;display:grid;text-align:left;justify-content:start;padding:12px 16px;gap:4px;white-space:normal;margin-top:8px;border-radius:14px;line-height:1.35}
+.op-vaihda .plain span{font-weight:400;font-size:1rem}
+.op-vaihda .plain[aria-pressed=true]{background:var(--sand);box-shadow:inset 4px 0 var(--blue)}
+.op-vaihda .plain[aria-pressed=true] b:after{content:" ✓"}
+.op-vaihda .plain:last-child{width:auto;border:0;text-decoration:underline}
+.op-luku{padding:16px 20px;background:var(--sand);border-radius:16px;margin:12px 0 18px}
+.op-luku p{margin:5px 0 10px}
+.op-luku a{font-size:.92em}
+.op-alkuohje .kuvitus.avaus{display:none}
+.op-alkuohje #content{margin-top:16px}
+.op-alkuohje #content>:first-child{margin-top:0}
+#puu .blokki[aria-current=step]{background:var(--sand);box-shadow:inset 0 0 0 2px var(--ink)}
+.polkunapit{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.polkunapit[hidden],#steps[hidden],aside label[hidden],aside select[hidden]{display:none!important}
+main>button.op-avaa-puu{display:none}
+@media(max-width:850px){
+  main>button.op-avaa-puu{display:flex;align-items:center;justify-content:space-between;margin:0;width:100%;padding:10px 15px;border:1px solid var(--rule);min-height:44px;background:var(--card);border-radius:13px}
+  body main>aside:not(.op-avattu){display:none}
+  body main>aside.op-avattu{margin:0 0 8px;padding:0}
+  body main:has(>button.op-avaa-puu){row-gap:15px}
+  body main>article{margin-top:0;padding-top:0}
+  .polkunapit{margin:6px 0}
+  .polkunapit .plain{padding:8px 11px;font-size:.88rem}
+  #reitti{margin-top:8px;margin-bottom:12px}
+}
 </style></head>
 <body>
 <header><div class="wrap"><div class="brand"><i class="dot"></i>Osio 01: Tekoälyn peruskäyttö</div><span class="tag">Verkkokurssi</span></div></header>
@@ -1738,7 +1766,7 @@ function talteen(){
 $('keepbtn').onclick=()=>{remember.checked=true;remember.onchange();$('keep').tabIndex=-1;$('keep').focus()}
 function save(){
  if(remember.checked)try{
-  localStorage.setItem(key,JSON.stringify(state))
+  state.opMuokattu=Date.now();localStorage.setItem(key,JSON.stringify(state))
   message.textContent='Tallennettu tähän selaimeen. Voit poistaa tallennuksen poistamalla valinnan.'
  }catch{remember.checked=false;message.textContent='Tallennus ei onnistunut. Kopioi muistiinpanot ennen sulkemista.';talteen()}
 }
@@ -2235,4 +2263,204 @@ talteen();window.addEventListener('pagehide',save);render(false)
  render=function(move=true){ennen(move);document.querySelectorAll('#content a[href*="?chatti="]').forEach(a=>{const k=a.getAttribute('href').match(/chatti=([\w-]+)/)[1];if(!D.chatit[k])return;const j=e('div','','chatti');(a.closest('p')||a).replaceWith(j);tee(k,j)})}
  render(false)
 }
-</script><script>{const b=Number((location.hash.match(/^#blokki-(\d+)$/)||[])[1]);if(b>=1&&b<=data.length)go(b-1,0)}</script><footer class="ai-merkinta"><style>.ai-merkinta{clear:both;box-sizing:border-box;width:100%;margin:0;padding:22px 24px;display:flex;justify-content:center;background:none;border:0}.ai-merkinta img{display:block;height:22px;width:99px;max-width:none;margin:0;border:0;border-radius:0;box-shadow:none}</style><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz48c3ZnIGlkPSJDYWxxdWVfMSIgZGF0YS1uYW1lPSJDYWxxdWUgMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIyMjYgMTM5IDEyNDEgMjc3Ij48ZGVmcz48c3R5bGU+CiAgICAgIC5jbHMtMSB7CiAgICAgICAgZmlsbC1ydWxlOiBldmVub2RkOwogICAgICAgIG9wYWNpdHk6IC41OwogICAgICB9CgogICAgICAuY2xzLTIgewogICAgICAgIGZpbGw6ICNmZmY7CiAgICAgIH0KICAgIDwvc3R5bGU+PC9kZWZzPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTM3Ni42NSw0MTAuNzdoOTM5LjQ4Yzg1LjU1LDAsMTQ1LjU0LTU5Ljk0LDE0NS41NC0xMzMuMmgwYzAtNzMuMjctNTkuOTktMTMzLjIxLTE0NS41NC0xMzMuMjFIMzgxLjY1Yy04NS41NSwwLTE1MC41NCw1OS45NC0xNTAuNTQsMTMzLjJoMGMwLDczLjI2LDY0Ljk5LDEzMy4yLDE1MC41NCwxMzMuMiIvPjxnPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTYyNi40NiwzMjUuNjNjLS45MiwwLTEuNzItLjMyLTIuNC0uOTYtLjY5LS42NC0xLjAzLTEuNDYtMS4wMy0yLjQ3di04OS4yNWMwLTEuMDEuMzQtMS44MywxLjAzLTIuNDcuNjktLjY0LDEuNDktLjk2LDIuNC0uOTZoMTIuNzdjMS4zNywwLDIuNC4zNywzLjA5LDEuMS42OS43MywxLjE3LDEuMjgsMS40NCwxLjY1bDI1LjI3LDQ2LjU1LDI1LjU0LTQ2LjU1Yy4xOC0uMzcuNjItLjkxLDEuMy0xLjY1LjY5LS43MywxLjcyLTEuMSwzLjA5LTEuMWgxMi43N2MxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3Y4OS4yNWMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDcuOTYtMi40Ny45NmgtMTQuMDFjLS45MiwwLTEuNjktLjMyLTIuMzMtLjk2LS42NC0uNjQtLjk2LTEuNDYtLjk2LTIuNDd2LTU1LjQ3bC0xNy40NCwzMi42OGMtLjQ2LjgyLTEuMDUsMS41Ni0xLjc5LDIuMi0uNzMuNjQtMS42OS45Ni0yLjg4Ljk2aC02LjQ1Yy0xLjE5LDAtMi4xNS0uMzItMi44OC0uOTYtLjczLS42NC0xLjMzLTEuMzctMS43OS0yLjJsLTE3LjQ0LTMyLjY4djU1LjQ3YzAsMS4wMS0uMzIsMS44My0uOTYsMi40Ny0uNjQuNjQtMS40Mi45Ni0yLjMzLjk2aC0xNC4wMVoiLz48cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik03ODQuMjgsMzI3Yy04LjMzLDAtMTUuNTItMS4zNy0yMS41Ni00LjEyLTYuMDQtMi43NS0xMC43Ni02Ljg5LTE0LjE0LTEyLjQzLTMuMzktNS41NC01LjIyLTEyLjUyLTUuNDktMjAuOTQtLjA5LTMuOTMtLjE0LTcuODUtLjE0LTExLjc0cy4wNC03Ljg1LjE0LTExLjg4Yy4yNy04LjI0LDIuMTMtMTUuMTcsNS41Ni0yMC44LDMuNDMtNS42Myw4LjE5LTkuODYsMTQuMjgtMTIuNyw2LjA5LTIuODQsMTMuMi00LjI2LDIxLjM1LTQuMjZzMTUuMTMsMS40MiwyMS4yMSw0LjI2YzYuMDksMi44NCwxMC44Nyw3LjA3LDE0LjM1LDEyLjcsMy40OCw1LjYzLDUuMzEsMTIuNTYsNS40OSwyMC44LjE4LDQuMDMuMjgsNy45OS4yOCwxMS44OHMtLjA5LDcuODEtLjI4LDExLjc0Yy0uMjcsOC40Mi0yLjExLDE1LjQtNS40OSwyMC45NC0zLjM5LDUuNTQtOC4xLDkuNjgtMTQuMTQsMTIuNDMtNi4wNCwyLjc1LTEzLjE4LDQuMTItMjEuNDIsNC4xMlpNNzg0LjI4LDMwOS4yOWM1LjMxLDAsOS42OC0xLjYyLDEzLjExLTQuODgsMy40My0zLjI1LDUuMjQtOC40NCw1LjQyLTE1LjU4LjE4LTQuMDMuMjctNy44LjI3LTExLjMzcy0uMDktNy4yNS0uMjctMTEuMTljLS4wOS00Ljc2LS45Ni04LjY1LTIuNjEtMTEuNjctMS42NS0zLjAyLTMuODItNS4yNC02LjUyLTYuNjYtMi43LTEuNDItNS44NC0yLjEzLTkuNDEtMi4xM3MtNi43My43MS05LjQ3LDIuMTNjLTIuNzUsMS40Mi00LjkyLDMuNjQtNi41Miw2LjY2LTEuNiwzLjAyLTIuNSw2LjkxLTIuNjgsMTEuNjctLjA5LDMuOTQtLjE0LDcuNjctLjE0LDExLjE5cy4wNCw3LjMuMTQsMTEuMzNjLjI3LDcuMTQsMi4xLDEyLjM0LDUuNDksMTUuNTgsMy4zOSwzLjI1LDcuNzgsNC44OCwxMy4xOCw0Ljg4WiIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTg1Ni42OSwzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45NmgzNC40N2M5LjE1LDAsMTYuOCwxLjQ0LDIyLjkzLDQuMzMsNi4xMywyLjg4LDEwLjgyLDcuMDksMTQuMDcsMTIuNjMsMy4yNSw1LjU0LDQuOTYsMTIuMzgsNS4xNSwyMC41My4wOSw0LjAzLjE0LDcuNTUuMTQsMTAuNTdzLS4wNSw2LjUtLjE0LDEwLjQ0Yy0uMjcsOC41MS0xLjk3LDE1LjU2LTUuMDgsMjEuMTUtMy4xMSw1LjU4LTcuNjksOS43My0xMy43MywxMi40My02LjA0LDIuNy0xMy41OSw0LjA1LTIyLjY2LDQuMDVoLTM1LjE1Wk04NzUuMDksMzA3LjkyaDE2LjA3YzQuNTgsMCw4LjMzLS42OSwxMS4yNi0yLjA2LDIuOTMtMS4zNyw1LjEtMy41NSw2LjUyLTYuNTIsMS40Mi0yLjk3LDIuMTctNi44NCwyLjI3LTExLjYuMDktMi42NS4xNi01LjAzLjIxLTcuMTQuMDQtMi4xMS4wNC00LjIxLDAtNi4zMi0uMDUtMi4xLS4xMi00LjQ0LS4yMS03LS4xOC02Ljg3LTEuOTUtMTEuOTItNS4yOS0xNS4xNy0zLjM0LTMuMjUtOC40OS00Ljg4LTE1LjQ1LTQuODhoLTE1LjM4djYwLjY5WiIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTk2NC42NywzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45NmgxNS41MmMxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3Y4OS4yNWMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDYuOTYtMi40Ny45NmgtMTUuNTJaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTAxOCwzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45Nmg2MS4yNGMxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3YxMS42N2MwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDcuOTYtMi40Ny45NmgtNDMuMjV2MjMuMjFoNDAuNTFjMS4wMSwwLDEuODMuMzIsMi40Ny45Ni42NC42NC45NiwxLjQ3Ljk2LDIuNDd2MTEuNjdjMCwuOTItLjMyLDEuNy0uOTYsMi4zM3MtMS40Ni45Ni0yLjQ3Ljk2aC00MC41MXYzMi41NGMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDYuOTYtMi40Ny45NmgtMTQuNTZaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTExMi4yNSwzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45NmgxNS41MmMxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3Y4OS4yNWMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDYuOTYtMi40Ny45NmgtMTUuNTJaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTE2NS41NywzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45Nmg2Mi4yYzEuMDEsMCwxLjgzLjMyLDIuNDcuOTYuNjQuNjQuOTYsMS40Ni45NiwyLjQ3djEwLjk5YzAsLjkyLS4zMiwxLjY5LS45NiwyLjMzcy0xLjQ3Ljk2LTIuNDcuOTZoLTQ0LjQ5djIxLjU2aDQxLjQ3YzEuMDEsMCwxLjgzLjMyLDIuNDcuOTYuNjQuNjQuOTYsMS40Ny45NiwyLjQ3djEwLjE2YzAsLjkyLS4zMiwxLjctLjk2LDIuMzMtLjY0LjY0LTEuNDcuOTYtMi40Ny45NmgtNDEuNDd2MjIuMjVoNDUuNTljMS4wMSwwLDEuODMuMzIsMi40Ny45Ni42NC42NC45NiwxLjQ3Ljk2LDIuNDd2MTAuODVjMCwxLjAxLS4zMiwxLjgzLS45NiwyLjQ3LS42NC42NC0xLjQ3Ljk2LTIuNDcuOTZoLTYzLjNaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTI2Mi43LDMyNS42M2MtMS4wMSwwLTEuODMtLjMyLTIuNDctLjk2LS42NC0uNjQtLjk2LTEuNDYtLjk2LTIuNDd2LTg5LjI1YzAtMS4wMS4zMi0xLjgzLjk2LTIuNDcuNjQtLjY0LDEuNDYtLjk2LDIuNDctLjk2aDM0LjQ3YzkuMTUsMCwxNi44LDEuNDQsMjIuOTMsNC4zMyw2LjEzLDIuODgsMTAuODIsNy4wOSwxNC4wNywxMi42MywzLjI1LDUuNTQsNC45NiwxMi4zOCw1LjE1LDIwLjUzLjA5LDQuMDMuMTQsNy41NS4xNCwxMC41N3MtLjA1LDYuNS0uMTQsMTAuNDRjLS4yNyw4LjUxLTEuOTcsMTUuNTYtNS4wOCwyMS4xNS0zLjExLDUuNTgtNy42OSw5LjczLTEzLjczLDEyLjQzLTYuMDQsMi43LTEzLjU5LDQuMDUtMjIuNjYsNC4wNWgtMzUuMTVaTTEyODEuMSwzMDcuOTJoMTYuMDdjNC41OCwwLDguMzMtLjY5LDExLjI2LTIuMDYsMi45My0xLjM3LDUuMS0zLjU1LDYuNTItNi41MiwxLjQyLTIuOTcsMi4xNy02Ljg0LDIuMjctMTEuNi4wOS0yLjY1LjE2LTUuMDMuMjEtNy4xNC4wNC0yLjExLjA0LTQuMjEsMC02LjMyLS4wNS0yLjEtLjEyLTQuNDQtLjIxLTctLjE4LTYuODctMS45NS0xMS45Mi01LjI5LTE1LjE3LTMuMzQtMy4yNS04LjQ5LTQuODgtMTUuNDUtNC44OGgtMTUuMzh2NjAuNjlaIi8+PC9nPjxnPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTM0OS45LDM0MWMtLjk4LDAtMS44Ny0uNC0yLjY2LTEuMTktLjgtLjc5LTEuMTktMS42OC0xLjE5LTIuNjYsMC0uNjEuMDYtMS4xNi4xOC0xLjY1bDQzLjE4LTExNy45NmMuMzctMS4zNSwxLjEzLTIuNTQsMi4zLTMuNTgsMS4xNi0xLjA0LDIuNzgtMS41Niw0Ljg3LTEuNTZoMjcuMTljMi4wOCwwLDMuNy41Miw0Ljg3LDEuNTYsMS4xNiwxLjA0LDEuOTMsMi4yNCwyLjMsMy41OGw0Mi45OSwxMTcuOTZjLjI0LjQ5LjM3LDEuMDQuMzcsMS42NSwwLC45OC0uNCwxLjg3LTEuMTksMi42Ni0uOC44LTEuNzUsMS4xOS0yLjg1LDEuMTloLTIyLjZjLTEuODQsMC0zLjIyLS40Ni00LjEzLTEuMzgtLjkyLS45Mi0xLjUtMS43NS0xLjc1LTIuNDhsLTcuMTctMTguNzRoLTQ5LjA2bC02Ljk4LDE4Ljc0Yy0uMjUuNzQtLjgsMS41Ni0xLjY1LDIuNDgtLjg2LjkyLTIuMzMsMS4zOC00LjQxLDEuMzhoLTIyLjZaTTM5My4wOCwyOTEuOTRoMzQuMThsLTE3LjI3LTQ4LjUxLTE2LjksNDguNTFaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNNDkzLjM5LDM0MWMtMS4zNSwwLTIuNDUtLjQzLTMuMzEtMS4yOS0uODYtLjg2LTEuMjktMS45Ni0xLjI5LTMuMzF2LTExOS40M2MwLTEuMzUuNDMtMi40NSwxLjI5LTMuMzFzMS45Ni0xLjI5LDMuMzEtMS4yOWgyNC42MmMxLjM1LDAsMi40NS40MywzLjMxLDEuMjkuODYuODYsMS4yOSwxLjk2LDEuMjksMy4zMXYxMTkuNDNjMCwxLjM1LS40MywyLjQ1LTEuMjksMy4zMXMtMS45NiwxLjI5LTMuMzEsMS4yOWgtMjQuNjJaIi8+PC9nPjwvc3ZnPg==" width="99" height="22" alt="Sisältöä on muokattu tekoälyllä"></footer></body></html>
+</script><script>{const b=Number((location.hash.match(/^#blokki-(\d+)$/)||[])[1]);if(b>=1&&b<=data.length)go(b-1,0)}</script><footer class="ai-merkinta"><style>.ai-merkinta{clear:both;box-sizing:border-box;width:100%;margin:0;padding:22px 24px;display:flex;justify-content:center;background:none;border:0}.ai-merkinta img{display:block;height:22px;width:99px;max-width:none;margin:0;border:0;border-radius:0;box-shadow:none}</style><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz48c3ZnIGlkPSJDYWxxdWVfMSIgZGF0YS1uYW1lPSJDYWxxdWUgMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIyMjYgMTM5IDEyNDEgMjc3Ij48ZGVmcz48c3R5bGU+CiAgICAgIC5jbHMtMSB7CiAgICAgICAgZmlsbC1ydWxlOiBldmVub2RkOwogICAgICAgIG9wYWNpdHk6IC41OwogICAgICB9CgogICAgICAuY2xzLTIgewogICAgICAgIGZpbGw6ICNmZmY7CiAgICAgIH0KICAgIDwvc3R5bGU+PC9kZWZzPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTM3Ni42NSw0MTAuNzdoOTM5LjQ4Yzg1LjU1LDAsMTQ1LjU0LTU5Ljk0LDE0NS41NC0xMzMuMmgwYzAtNzMuMjctNTkuOTktMTMzLjIxLTE0NS41NC0xMzMuMjFIMzgxLjY1Yy04NS41NSwwLTE1MC41NCw1OS45NC0xNTAuNTQsMTMzLjJoMGMwLDczLjI2LDY0Ljk5LDEzMy4yLDE1MC41NCwxMzMuMiIvPjxnPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTYyNi40NiwzMjUuNjNjLS45MiwwLTEuNzItLjMyLTIuNC0uOTYtLjY5LS42NC0xLjAzLTEuNDYtMS4wMy0yLjQ3di04OS4yNWMwLTEuMDEuMzQtMS44MywxLjAzLTIuNDcuNjktLjY0LDEuNDktLjk2LDIuNC0uOTZoMTIuNzdjMS4zNywwLDIuNC4zNywzLjA5LDEuMS42OS43MywxLjE3LDEuMjgsMS40NCwxLjY1bDI1LjI3LDQ2LjU1LDI1LjU0LTQ2LjU1Yy4xOC0uMzcuNjItLjkxLDEuMy0xLjY1LjY5LS43MywxLjcyLTEuMSwzLjA5LTEuMWgxMi43N2MxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3Y4OS4yNWMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDcuOTYtMi40Ny45NmgtMTQuMDFjLS45MiwwLTEuNjktLjMyLTIuMzMtLjk2LS42NC0uNjQtLjk2LTEuNDYtLjk2LTIuNDd2LTU1LjQ3bC0xNy40NCwzMi42OGMtLjQ2LjgyLTEuMDUsMS41Ni0xLjc5LDIuMi0uNzMuNjQtMS42OS45Ni0yLjg4Ljk2aC02LjQ1Yy0xLjE5LDAtMi4xNS0uMzItMi44OC0uOTYtLjczLS42NC0xLjMzLTEuMzctMS43OS0yLjJsLTE3LjQ0LTMyLjY4djU1LjQ3YzAsMS4wMS0uMzIsMS44My0uOTYsMi40Ny0uNjQuNjQtMS40Mi45Ni0yLjMzLjk2aC0xNC4wMVoiLz48cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik03ODQuMjgsMzI3Yy04LjMzLDAtMTUuNTItMS4zNy0yMS41Ni00LjEyLTYuMDQtMi43NS0xMC43Ni02Ljg5LTE0LjE0LTEyLjQzLTMuMzktNS41NC01LjIyLTEyLjUyLTUuNDktMjAuOTQtLjA5LTMuOTMtLjE0LTcuODUtLjE0LTExLjc0cy4wNC03Ljg1LjE0LTExLjg4Yy4yNy04LjI0LDIuMTMtMTUuMTcsNS41Ni0yMC44LDMuNDMtNS42Myw4LjE5LTkuODYsMTQuMjgtMTIuNyw2LjA5LTIuODQsMTMuMi00LjI2LDIxLjM1LTQuMjZzMTUuMTMsMS40MiwyMS4yMSw0LjI2YzYuMDksMi44NCwxMC44Nyw3LjA3LDE0LjM1LDEyLjcsMy40OCw1LjYzLDUuMzEsMTIuNTYsNS40OSwyMC44LjE4LDQuMDMuMjgsNy45OS4yOCwxMS44OHMtLjA5LDcuODEtLjI4LDExLjc0Yy0uMjcsOC40Mi0yLjExLDE1LjQtNS40OSwyMC45NC0zLjM5LDUuNTQtOC4xLDkuNjgtMTQuMTQsMTIuNDMtNi4wNCwyLjc1LTEzLjE4LDQuMTItMjEuNDIsNC4xMlpNNzg0LjI4LDMwOS4yOWM1LjMxLDAsOS42OC0xLjYyLDEzLjExLTQuODgsMy40My0zLjI1LDUuMjQtOC40NCw1LjQyLTE1LjU4LjE4LTQuMDMuMjctNy44LjI3LTExLjMzcy0uMDktNy4yNS0uMjctMTEuMTljLS4wOS00Ljc2LS45Ni04LjY1LTIuNjEtMTEuNjctMS42NS0zLjAyLTMuODItNS4yNC02LjUyLTYuNjYtMi43LTEuNDItNS44NC0yLjEzLTkuNDEtMi4xM3MtNi43My43MS05LjQ3LDIuMTNjLTIuNzUsMS40Mi00LjkyLDMuNjQtNi41Miw2LjY2LTEuNiwzLjAyLTIuNSw2LjkxLTIuNjgsMTEuNjctLjA5LDMuOTQtLjE0LDcuNjctLjE0LDExLjE5cy4wNCw3LjMuMTQsMTEuMzNjLjI3LDcuMTQsMi4xLDEyLjM0LDUuNDksMTUuNTgsMy4zOSwzLjI1LDcuNzgsNC44OCwxMy4xOCw0Ljg4WiIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTg1Ni42OSwzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45NmgzNC40N2M5LjE1LDAsMTYuOCwxLjQ0LDIyLjkzLDQuMzMsNi4xMywyLjg4LDEwLjgyLDcuMDksMTQuMDcsMTIuNjMsMy4yNSw1LjU0LDQuOTYsMTIuMzgsNS4xNSwyMC41My4wOSw0LjAzLjE0LDcuNTUuMTQsMTAuNTdzLS4wNSw2LjUtLjE0LDEwLjQ0Yy0uMjcsOC41MS0xLjk3LDE1LjU2LTUuMDgsMjEuMTUtMy4xMSw1LjU4LTcuNjksOS43My0xMy43MywxMi40My02LjA0LDIuNy0xMy41OSw0LjA1LTIyLjY2LDQuMDVoLTM1LjE1Wk04NzUuMDksMzA3LjkyaDE2LjA3YzQuNTgsMCw4LjMzLS42OSwxMS4yNi0yLjA2LDIuOTMtMS4zNyw1LjEtMy41NSw2LjUyLTYuNTIsMS40Mi0yLjk3LDIuMTctNi44NCwyLjI3LTExLjYuMDktMi42NS4xNi01LjAzLjIxLTcuMTQuMDQtMi4xMS4wNC00LjIxLDAtNi4zMi0uMDUtMi4xLS4xMi00LjQ0LS4yMS03LS4xOC02Ljg3LTEuOTUtMTEuOTItNS4yOS0xNS4xNy0zLjM0LTMuMjUtOC40OS00Ljg4LTE1LjQ1LTQuODhoLTE1LjM4djYwLjY5WiIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTk2NC42NywzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45NmgxNS41MmMxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3Y4OS4yNWMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDYuOTYtMi40Ny45NmgtMTUuNTJaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTAxOCwzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45Nmg2MS4yNGMxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3YxMS42N2MwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDcuOTYtMi40Ny45NmgtNDMuMjV2MjMuMjFoNDAuNTFjMS4wMSwwLDEuODMuMzIsMi40Ny45Ni42NC42NC45NiwxLjQ3Ljk2LDIuNDd2MTEuNjdjMCwuOTItLjMyLDEuNy0uOTYsMi4zM3MtMS40Ni45Ni0yLjQ3Ljk2aC00MC41MXYzMi41NGMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDYuOTYtMi40Ny45NmgtMTQuNTZaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTExMi4yNSwzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45NmgxNS41MmMxLjAxLDAsMS44My4zMiwyLjQ3Ljk2LjY0LjY0Ljk2LDEuNDYuOTYsMi40N3Y4OS4yNWMwLDEuMDEtLjMyLDEuODMtLjk2LDIuNDctLjY0LjY0LTEuNDYuOTYtMi40Ny45NmgtMTUuNTJaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTE2NS41NywzMjUuNjNjLTEuMDEsMC0xLjgzLS4zMi0yLjQ3LS45Ni0uNjQtLjY0LS45Ni0xLjQ2LS45Ni0yLjQ3di04OS4yNWMwLTEuMDEuMzItMS44My45Ni0yLjQ3LjY0LS42NCwxLjQ2LS45NiwyLjQ3LS45Nmg2Mi4yYzEuMDEsMCwxLjgzLjMyLDIuNDcuOTYuNjQuNjQuOTYsMS40Ni45NiwyLjQ3djEwLjk5YzAsLjkyLS4zMiwxLjY5LS45NiwyLjMzcy0xLjQ3Ljk2LTIuNDcuOTZoLTQ0LjQ5djIxLjU2aDQxLjQ3YzEuMDEsMCwxLjgzLjMyLDIuNDcuOTYuNjQuNjQuOTYsMS40Ny45NiwyLjQ3djEwLjE2YzAsLjkyLS4zMiwxLjctLjk2LDIuMzMtLjY0LjY0LTEuNDcuOTYtMi40Ny45NmgtNDEuNDd2MjIuMjVoNDUuNTljMS4wMSwwLDEuODMuMzIsMi40Ny45Ni42NC42NC45NiwxLjQ3Ljk2LDIuNDd2MTAuODVjMCwxLjAxLS4zMiwxLjgzLS45NiwyLjQ3LS42NC42NC0xLjQ3Ljk2LTIuNDcuOTZoLTYzLjNaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTI2Mi43LDMyNS42M2MtMS4wMSwwLTEuODMtLjMyLTIuNDctLjk2LS42NC0uNjQtLjk2LTEuNDYtLjk2LTIuNDd2LTg5LjI1YzAtMS4wMS4zMi0xLjgzLjk2LTIuNDcuNjQtLjY0LDEuNDYtLjk2LDIuNDctLjk2aDM0LjQ3YzkuMTUsMCwxNi44LDEuNDQsMjIuOTMsNC4zMyw2LjEzLDIuODgsMTAuODIsNy4wOSwxNC4wNywxMi42MywzLjI1LDUuNTQsNC45NiwxMi4zOCw1LjE1LDIwLjUzLjA5LDQuMDMuMTQsNy41NS4xNCwxMC41N3MtLjA1LDYuNS0uMTQsMTAuNDRjLS4yNyw4LjUxLTEuOTcsMTUuNTYtNS4wOCwyMS4xNS0zLjExLDUuNTgtNy42OSw5LjczLTEzLjczLDEyLjQzLTYuMDQsMi43LTEzLjU5LDQuMDUtMjIuNjYsNC4wNWgtMzUuMTVaTTEyODEuMSwzMDcuOTJoMTYuMDdjNC41OCwwLDguMzMtLjY5LDExLjI2LTIuMDYsMi45My0xLjM3LDUuMS0zLjU1LDYuNTItNi41MiwxLjQyLTIuOTcsMi4xNy02Ljg0LDIuMjctMTEuNi4wOS0yLjY1LjE2LTUuMDMuMjEtNy4xNC4wNC0yLjExLjA0LTQuMjEsMC02LjMyLS4wNS0yLjEtLjEyLTQuNDQtLjIxLTctLjE4LTYuODctMS45NS0xMS45Mi01LjI5LTE1LjE3LTMuMzQtMy4yNS04LjQ5LTQuODgtMTUuNDUtNC44OGgtMTUuMzh2NjAuNjlaIi8+PC9nPjxnPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTM0OS45LDM0MWMtLjk4LDAtMS44Ny0uNC0yLjY2LTEuMTktLjgtLjc5LTEuMTktMS42OC0xLjE5LTIuNjYsMC0uNjEuMDYtMS4xNi4xOC0xLjY1bDQzLjE4LTExNy45NmMuMzctMS4zNSwxLjEzLTIuNTQsMi4zLTMuNTgsMS4xNi0xLjA0LDIuNzgtMS41Niw0Ljg3LTEuNTZoMjcuMTljMi4wOCwwLDMuNy41Miw0Ljg3LDEuNTYsMS4xNiwxLjA0LDEuOTMsMi4yNCwyLjMsMy41OGw0Mi45OSwxMTcuOTZjLjI0LjQ5LjM3LDEuMDQuMzcsMS42NSwwLC45OC0uNCwxLjg3LTEuMTksMi42Ni0uOC44LTEuNzUsMS4xOS0yLjg1LDEuMTloLTIyLjZjLTEuODQsMC0zLjIyLS40Ni00LjEzLTEuMzgtLjkyLS45Mi0xLjUtMS43NS0xLjc1LTIuNDhsLTcuMTctMTguNzRoLTQ5LjA2bC02Ljk4LDE4Ljc0Yy0uMjUuNzQtLjgsMS41Ni0xLjY1LDIuNDgtLjg2LjkyLTIuMzMsMS4zOC00LjQxLDEuMzhoLTIyLjZaTTM5My4wOCwyOTEuOTRoMzQuMThsLTE3LjI3LTQ4LjUxLTE2LjksNDguNTFaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNNDkzLjM5LDM0MWMtMS4zNSwwLTIuNDUtLjQzLTMuMzEtMS4yOS0uODYtLjg2LTEuMjktMS45Ni0xLjI5LTMuMzF2LTExOS40M2MwLTEuMzUuNDMtMi40NSwxLjI5LTMuMzFzMS45Ni0xLjI5LDMuMzEtMS4yOWgyNC42MmMxLjM1LDAsMi40NS40MywzLjMxLDEuMjkuODYuODYsMS4yOSwxLjk2LDEuMjksMy4zMXYxMTkuNDNjMCwxLjM1LS40MywyLjQ1LTEuMjksMy4zMXMtMS45NiwxLjI5LTMuMzEsMS4yOWgtMjQuNjJaIi8+PC9nPjwvc3ZnPg==" width="99" height="22" alt="Sisältöä on muokattu tekoälyllä"></footer><script>
+{
+// Tekoälyn perusteiden näytteessä ei ole valmiita reittejä. Indeksit pidetään
+// alkuperäisinä, jotta muistiinpanot, keskustelut ja suorat linkit säilyvät.
+const reitit = [
+  {kenelle:'Lue esimerkit ja tee harjoitukset järjestyksessä.'},
+  {kenelle:'Tee harjoitukset ja tarkista osaamisesi kysymyksillä.'},
+  {kenelle:data.some(o=>o.jaksot.some(s=>s.tyyppi==='arvioitava'))
+      ? 'Siirry arvioitavan tehtävän ohjeisiin.' : 'Tee valmiin osan käytännön tehtävät.'}
+];
+const opArvio = data.some(o=>o.jaksot.some(s=>s.tyyppi==='arvioitava'));
+const opListat = reitit.map((_,nro)=>data.map((o,l)=>{
+  const arvio = o.jaksot.some(s=>s.tyyppi==='arvioitava');
+  const js = o.jaksot.flatMap((s,j)=>{
+    if(nro===0) return l===0 && j===0 ? [] : [j];
+    if(arvio) return [j];
+    if(nro===2 && opArvio) return [];
+    return s.tyyppi==='tehtava' || (nro===1 && s.tyyppi==='testi') ? [j] : [];
+  });
+  return {l,js};
+}).filter(g=>g.js.length));
+function opValittu(){return reitit[state.opTapa] ? state.opTapa : null}
+function opLista(){return opListat[opValittu()]||[]}
+function opRyhma(){return opLista().find(g=>g.l===state.l && g.js.includes(state.j))}
+function opAlussa(){return opRyhma() && opRyhma()===opLista()[0] && state.j===opRyhma().js[0]}
+function opAvaa(nro){
+  const sama=state.opTapa===nro;
+  state.opTapa=nro;
+  state.opKaikki=false;
+  if(sama && opRyhma() && !state.done[nykyinen()])return;
+  const ryhmat=opLista();
+  const g=ryhmat.find(g=>g.js.some(j=>!state.done[g.l+'.'+j]))||ryhmat[0];
+  state.l=g.l;
+  state.j=g.js.find(j=>!state.done[g.l+'.'+j])??g.js[0];
+}
+const opPuu=$('puu'),opNapit=el('div','','polkunapit');
+const opKaikki=el('button','','plain'),opVaihto=el('button','','plain');
+opNapit.append(opKaikki,opVaihto);
+opPuu.after(opNapit);
+opKaikki.onclick=()=>{
+  if(state.opKaikki||!opRyhma())opAvaa(opValittu());
+  else state.opKaikki=true;
+  render(false);save();
+};
+const opSisalto=el('p','','op-tapa');
+$('kind').parentElement.before(opSisalto);
+const opValikko=valikko;
+valikko=function(){
+  lessons.replaceChildren(...data.map((o,i)=>new Option(o.nimi,String(i))));
+  lessons.value=state.l;
+  opValikko();
+  const nyt=opRyhma(),lista=opLista(),rajattu=nyt&&!state.opKaikki;
+  opNapit.hidden=opSisalto.hidden=opValittu()===null;
+  opKaikki.textContent=rajattu?'Näytä koko osio':'Näytä vain valitsemani kohdat';
+  opSisalto.textContent=rajattu?opAsetukset.nimet[opValittu()]:'Koko osio';
+  lessons.hidden=$('lessonLabel').hidden=(rajattu?lista.length:data.length)<2;
+  if(!rajattu)return;
+  const osat=[...opPuu.children];
+  const aktiivinen=$('steps');
+  [...aktiivinen.children].forEach((btn,j)=>{
+    const i=nyt.js.indexOf(j);
+    if(i===-1)btn.remove();
+    else {
+      const em=btn.querySelector('em');
+      em.textContent=em.textContent.replace(/^\d+/,String(i+1));
+    }
+  });
+  [...jump.options].forEach(o=>{
+    const i=nyt.js.indexOf(+o.value);
+    if(i===-1)o.remove();
+    else o.textContent=o.textContent.replace(/\d+/,String(i+1));
+  });
+  jump.value=state.j;
+  lessons.replaceChildren();
+  opPuu.replaceChildren();
+  let yht=0,tehty=0;
+  lista.forEach(({l,js},i)=>{
+    const li=osat[l],b=li.querySelector('button');
+    const maara=js.filter(j=>state.done[l+'.'+j]).length;
+    yht+=js.length;tehty+=maara;
+    b.querySelector('i').textContent=i+1;
+    b.querySelector('span').textContent=maara+' / '+js.length;
+    b.onclick=()=>go(l,js[0]);
+    opPuu.append(li);
+    lessons.add(new Option((i+1)+'. '+b.querySelector('b').textContent,l));
+  });
+  lessons.value=state.l;
+  $('count').textContent=tehty+' / '+yht+' vaihetta tehty';
+  document.querySelector('.mitta i').style.width=(tehty/yht*100)+'%';
+};
+lessons.onchange=()=>{
+  const l=Number(lessons.value);
+  const g=!state.opKaikki && opLista().find(g=>g.l===l);
+  go(l,g?g.js[0]:0);
+};
+const opAlkuperainen=render;
+render=function(move=true){
+  opAlkuperainen(move);
+  const g=opRyhma();
+  if(!g||state.opKaikki)return;
+  const vaiheet=opLista().flatMap(g=>g.js.map(j=>[g.l,j]));
+  const i=vaiheet.findIndex(([l,j])=>l===state.l&&j===state.j);
+  $('where').textContent='Vaihe '+(g.js.indexOf(state.j)+1)+' / '+g.js.length;
+  $('prev').disabled=i===0;
+  $('prev').onclick=()=>{if(i>0)go(...vaiheet[i-1])};
+  $('finished').hidden=i+1<vaiheet.length;
+  if(!$('finished').hidden){
+    $('left').replaceChildren(el('b','Olet valitsemasi polun lopussa.'));
+  }else{
+    $('next').textContent='Seuraava →';
+    $('next').onclick=()=>{
+      if(JATKAMALLA.has(data[state.l].jaksot[state.j].tyyppi))merkitse(nykyinen());
+      go(...vaiheet[i+1]);
+    };
+  }
+};
+
+ const opAsetukset = {"kurssi": "teko", "numero": "01", "seuraava": "02", "nimet": ["Asia on minulle uusi", "Osaan jo jonkin verran", "Hallitsen asian jo"]};
+ reitit.forEach((r,i)=>{r.nimi=opAsetukset.nimet[i] || r.nimi});
+ const opValinta = location.hash.match(/^#aloitus-([123])$/);
+ const opSivu = document.querySelector('main > aside');
+ const opNayta = el('button','','plain op-avaa-puu');
+ opSivu.id='op-sivupalkki';
+ opNayta.setAttribute('aria-controls',opSivu.id);
+ function opValikkoAuki(on) {
+   opNayta.setAttribute('aria-expanded',String(on));
+   opNayta.textContent=on?'Sulje opiskelupolku −':'Oma opiskelupolku +';
+   opSivu.classList.toggle('op-avattu',on);
+ }
+ opSivu.before(opNayta);
+ opValikkoAuki(false);
+ opNayta.onclick=()=>opValikkoAuki(!opSivu.classList.contains('op-avattu'));
+ opSivu.addEventListener('change',e=>{
+   if(e.target.matches('select'))opValikkoAuki(false);
+ });
+ const opDialogi = el('dialog','','op-vaihda');
+ const opOtsikko = el('h2','Valitse, miten opiskelet');
+ opOtsikko.id = 'op-tavan-otsikko';
+ opDialogi.setAttribute('aria-labelledby',opOtsikko.id);
+ opDialogi.append(opOtsikko,el('p','Jo tekemäsi merkinnät säilyvät, kun vaihdat opiskelutapaa.'));
+ function opVaihda(nro) {
+   opAvaa(nro);
+   opValikkoAuki(false);
+   try { history.replaceState(null,'','#aloitus-'+(nro+1)); } catch {}
+   render();
+   save();
+ }
+ opAsetukset.nimet.forEach((nimi,i) => {
+   const b=el('button','','plain');
+   b.append(el('b',nimi));
+   const kuvaus = reitit[i]?.kenelle;
+   if (kuvaus) b.append(el('span',kuvaus));
+   b.onclick=()=>{opDialogi.close();opVaihda(i)};
+   opDialogi.append(b);
+ });
+ const opSulje = el('button','Peruuta','plain');
+ opSulje.onclick=()=>opDialogi.close();
+ opDialogi.append(opSulje);
+ document.body.append(opDialogi);
+ opVaihto.textContent='Vaihda opiskelutapaa';
+ opVaihto.onclick=()=>{
+   [...opDialogi.querySelectorAll('button')].slice(0,3).forEach((b,i)=>{
+     b.setAttribute('aria-pressed',String(opValittu()===i));
+   });
+   opDialogi.showModal();
+ };
+ // Vanha tunniste 0.0 on yhä käytettävissä ohjeena. Sen avaaminen ei ole edellytys.
+ const opPiirra=render;
+ render=function(move=true){
+   opPiirra(move);
+   const s=data[state.l].jaksot[state.j];
+   const c=$('content');
+   const alussa=opAlussa();
+   document.body.classList.toggle('op-alkuohje', !!alussa && state.j===0 && state.l!==0);
+   if (alussa && s.nimi==='Muistatko? Kurssin kulku') {
+     const ohje=el('div','','op-luku');
+     ohje.append(el('b','Lue ensin'));
+     ohje.append(el('p',opAsetukset.kurssi==='tuki'
+       ? 'Kokeile ensin itse ja katso vasta sitten mallia. Palautuksen nimen alussa on arvioitavan tehtävän numero. Kurssin viimeisessä osiossa tarvitset aiemmin rakentamaasi palvelinta.'
+       : 'Kokeile tehdä asia itse ilman mallia. Jos harjoitus jää kesken, kirjoita muistiin, mihin jäit. Voit jatkaa eteenpäin ja palata siihen myöhemmin. Arvioinnissa S− tarkoittaa hyväksyttyä työtä, jossa on vielä parannettavaa.'));
+     const a=el('a','Kurssin opiskeluohjeet');
+     a.href='index.html#ohje';a.target='_blank';a.rel='noopener';
+     ohje.append(a);
+     c.prepend(ohje);
+   }
+   if (opValittu() !== null && !$('finished').hidden && !$('next').textContent.includes('Kohtaan')) {
+     const nro=opAsetukset.seuraava;
+     $('next').textContent=nro?'Seuraava osio →':'Kurssin etusivulle →';
+     $('next').onclick=()=>{
+       if (JATKAMALLA.has(s.tyyppi)) merkitse(nykyinen());
+       save();
+       location.href=nro?'osio-'+nro+'.html':'index.html';
+     };
+   }
+ };
+ if (opValinta) opAvaa(Number(opValinta[1])-1);
+ render(false);
+ if (opValinta) save();
+
+}
+</script></body></html>
