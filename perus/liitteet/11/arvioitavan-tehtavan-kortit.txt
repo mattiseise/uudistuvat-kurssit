@@ -6,7 +6,7 @@ ASIAKKAAN KORTTI: Kortti 0
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -61,7 +61,7 @@ ASIAKKAAN KORTTI: Kortti 1
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -116,7 +116,7 @@ ASIAKKAAN KORTTI: Kortti 2
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -171,7 +171,7 @@ ASIAKKAAN KORTTI: Kortti 3
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -226,7 +226,7 @@ ASIAKKAAN KORTTI: Kortti 4
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -281,7 +281,7 @@ ASIAKKAAN KORTTI: Kortti 5
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -336,7 +336,7 @@ ASIAKKAAN KORTTI: Kortti 6
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -391,7 +391,7 @@ ASIAKKAAN KORTTI: Kortti 7
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -446,7 +446,7 @@ ASIAKKAAN KORTTI: Kortti 8
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -501,7 +501,7 @@ ASIAKKAAN KORTTI: Kortti 9
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.

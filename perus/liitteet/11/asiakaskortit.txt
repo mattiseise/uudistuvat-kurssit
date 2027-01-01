@@ -6,7 +6,7 @@ ASIAKKAAN KORTTI: Kirjaston työntekijä ja iso näyttö
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -61,7 +61,7 @@ ASIAKKAAN KORTTI: Pyöräkorjaamon myyjä ja tabletti
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -116,7 +116,7 @@ ASIAKKAAN KORTTI: Kone ei käynnisty, asiakas 1
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -171,7 +171,7 @@ ASIAKKAAN KORTTI: Kone ei käynnisty, asiakas 2
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -226,7 +226,7 @@ ASIAKKAAN KORTTI: Kone ei käynnisty, asiakas 3
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -281,7 +281,7 @@ ASIAKKAAN KORTTI: Pyöräkorjaamon omistaja ja varasto-ohjelma
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -336,7 +336,7 @@ ASIAKKAAN KORTTI: Pyöräkorjaamon myyjä ja rikki mennyt hinnasto
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -391,7 +391,7 @@ ASIAKKAAN KORTTI: Rikki mennyt tabletti ja matka illalla
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -411,7 +411,7 @@ ALOITAT NÄIN
 Tämä putosi, ja näyttö on ihan säpäleinä. Pakko saada kuntoon ennen kello kuutta, lähden tänään matkalle!
 
 PIILOTETTU TARVE, jota et kerro itse
-Hän tarvitsee matkaliput ja hotellin osoitteen, jotka ovat sähköpostissa. Tabletin hän voisi korjauttaa matkan jälkeen. Tabletti on hänen omansa, eikä Help Desk korjaa omia laitteita.
+Hän tarvitsee matkaliput ja hotellin osoitteen, jotka ovat sähköpostissa. Tabletin hän voisi korjauttaa matkan jälkeen. Tabletti on hänen omansa, eikä Paja korjaa omia laitteita.
 
 VASTAUKSESI, KUN KYSYN
 - Mitä tapahtuu tai mitä ruudulla näkyy: Lasi on rikki ja ruutu vilkkuu. Kosketus ei toimi kuin yläreunasta.
@@ -446,7 +446,7 @@ ASIAKKAAN KORTTI: Vihainen opettaja ja kadonneet koneet
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -501,7 +501,7 @@ ASIAKKAAN KORTTI: Kone puhuu
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -556,7 +556,7 @@ ASIAKKAAN KORTTI: Asiakas 1, kello 8.10
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -611,7 +611,7 @@ ASIAKKAAN KORTTI: Asiakas 2, kello 9.40
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -666,7 +666,7 @@ ASIAKKAAN KORTTI: Asiakas 3, kello 10.15
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -721,7 +721,7 @@ ASIAKKAAN KORTTI: Asiakas 4, kello 11.30
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
@@ -776,7 +776,7 @@ ASIAKKAAN KORTTI: Asiakas 5, kello 13.05
 Tämä sama kortti käy ihmiselle ja tekoälylle.
 
 TEHTÄVÄSI
-Sinä esität asiakasta. Minä olen harjoittelija Help Deskissä ja harjoittelen asiakaspalvelua. Puhutaan suomea.
+Sinä esität asiakasta. Minä olen harjoittelija Pajassa ja harjoittelen asiakaspalvelua. Puhutaan suomea.
 
 SÄÄNNÖT
 1. Aloita keskustelu sanomalla vain kohdan ALOITAT NÄIN teksti. Odota sitten, mitä sanon.
